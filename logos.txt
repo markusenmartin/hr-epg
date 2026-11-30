@@ -228,7 +228,7 @@ HR: ARENA SPORT 6 HD  ->  https://iptv-epg.org/images/XFEs3rV22DNFZZcvOUE55q8X0p
 HR: ARENA SPORT 7 HD  ->  https://iptv-epg.org/images/cVGD9_O8KIYcFbU_Kts_SGkOEgDUT1TD0eXyG2t0PTzl-b2MCGkTwVxa7jnTBweL1-6sdxGt5vxhum0cewFbPCDzvMG3AhzE_RNzeOYM4CCmo9ebTg
 HR: ARENA SPORT 8 HD  ->  https://iptv-epg.org/images/lsB616GZQz8Kywoo0z6HwvYdGPydm9MVPD2RUcgX9rbo7ENIsQM6DCEyNUwf7vDrh-9_6JGT8K6Wvsxt1Fjihq5iRNwPsphEBY0n-qipH1mLDRR9ow
 HR: ARENA SPORT 9 HD  ->  https://iptv-epg.org/images/4pMUFDi7r3pZ-UO12j6SYT0PQjgG83H0IsPTU5PC8Ua-0zvFEOr6WALEVqwCx8BoqPl3vSd7GFebDjE6rH4DxPL_HEewpHj10JtL8e0IbhE8uVRHpQ
-HR: AURORA TV HD  ->  https://ssc.a1.hr/ITV/pictures/logos/aurora_tv.png
+HR: AURORA TV HD  ->  https://iptv-epg.org/images/d6Qd5Oevxp5DKNXFmMoAS1XEJyf_9MuH7YmGjF6qWNVNORUCz3qrFC-oXhdxASryTOEphDECMWbuk0HJYokvb9UmYpnxwldSk52z47lnjzoSiw
 HR: AXN ADRIA  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN.png
 HR: AXN SPIN  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN%20Spin.png
 HR: BABY TV  ->  https://iptv-epg.org/images/P38gXKR47-ke2T4Eky0bI9GQGATF5cDPGEXd2X2kjIfpN8-hPwNKqkwJL_U2ZLOPQZOp43kmFeqW485VI8pLXkIav0Nt5GCONVPPNWElLb0
