@@ -19,7 +19,7 @@ BH: BDC TELEVIZIJA  ->  -
 BH: BHT FHD  ->  https://images-web.ug-be.cdn.united.cloud/2024/06/24/10/19/16/xl_light_480x270.png
 BH: BHT HD  ->  https://images-web.ug-be.cdn.united.cloud/2024/06/24/10/19/16/xl_light_480x270.png
 BH: BIR TV  ->  https://images.open-epg.com/6153.png
-BH: BN 2  ->  https://iptv-epg.org/images/xuIWJ9eZAhfi9-TE59Cmpcy3TiWb-MMgEs08GLcwO-PBg9UkgcFMq8aUvqxg0da0Dfn22htL6nOXWU_Ym_gYRmsye-I5pTD4SKgiQQ
+BH: BN 2  ->  https://images.open-epg.com/18924491.png
 BH: BN SAT HD  ->  https://ssc.a1.hr/ITV/pictures/logos/TV%20BN%20Sat.png
 BH: BN TV HD  ->  https://iptv-epg.org/images/71uCqBxkKqmyk5G2mTnTWSwM8cUiSHZh_x2E-bvpa05PONXRag8DdJCklvOMcc9fdXPoDs5PMF6-yTTq0zW1o2nZOJaCR4fKLJyq
 BH: CITY TV MOSTAR  ->  -
@@ -672,7 +672,7 @@ RS: VIASAT HISTORY HD  ->  https://iptv-epg.org/images/6AOzmNogBV2SpDonLXCKeNvrU
 RS: VIASAT NATURE  ->  https://iptv-epg.org/images/rHuIho6S3tVq2bngEqYNxkggOwNwUaW74_7odmhihyy5TTGAs_PPz2qcRcfXDH4nITfc3Z7TmVN7MQIo_ABdGqGSyhE8y0XSzRISoCp-IFrdR-JIsQ
 RS: VIKOM  ->  https://images.open-epg.com/nologo.png
 RS: WORLD FHD  ->  -
-RS: YU BOOMERANG  ->  https://images.open-epg.com/26714363.png
+RS: YU BOOMERANG  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/boomerang-rs.png
 RS: YU FOX CRIME  ->  https://iptv-epg.org/images/gmoREsggjCfmVqNGtuYbBML4viF7byhlkRU7fkjUxSQ5JFYUNvoAT012H5bzKyxNnHwmRg7hH7lICSqi5HhmxoVrph9aua9AQ53qVNOpPqvyug
 RS: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/fox-life-rs.png
 RS: YU FOX MOVIES  ->  https://iptv-epg.org/images/HIYeRmS3NnLfyGvPicX5CmCOxxJ6Xe5djjZVNeWvWrtc0mevRpl638oR4dmmqlCUcacac_ejFQk_tEtDY2j3NEm0LsLMYvLYsBh_yr3f4WILWCU
