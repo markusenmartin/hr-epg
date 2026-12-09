@@ -122,7 +122,7 @@ DK: C MORE FIRST  ->  https://iptv-epg.org/images/c-oJMT0hmLA7zCfBfNl2SNBvjNiAIr
 DK: C MORE HITS  ->  https://iptv-epg.org/images/OWoj_NW1gLynAPUG9QEyAcwOSDw0Zyzrm0QiGAz1cbqllO83bVy_4GQscOX3us6rwzrR1zMnLstuy8H7ruveeDkq5NXw2BhKdAuN6VGn9QCMkyM
 DK: C MORE SERIES  ->  https://iptv-epg.org/images/HlBpHVvUy1YonBy3NAl0-PO75U-ehFI4KDUr8ajksVfEsplLdO8m5Zoi_bi0Pcv9igMP6Z5DEawKn-yXaYoqZoOSZ5DCW5xXYhEpSnE-c3ILh8Z6-A
 DK: C MORE STARS  ->  https://iptv-epg.org/images/HNf31YxOK-ZXelLsifUINRX1psXHq09jth0RNo6oWZRrmPa6JaMtEia9OnvEndJthEhvEbXyhWLTzlxb6vAzPEmrb1NCeUFvAiQFxacmqn2yrUIg
-DK: CANAL 9 HD  ->  https://s.c.dk/tvlab/tvicons/prdcanal-9_1759319590_logo_large.png
+DK: CANAL 9 HD  ->  https://iptv-epg.org/images/AXSn6EITlb7Oh0o58RadJvvxLYtPecZGoZq6AIlzTQkdiKjMe0iHxgo_Dlun6t3JDAVTRRPu7RD5WcpnK-Td-ucgTRnDQ68_m5XktysNTfo
 DK: CARTOON NETWORK  ->  https://iptv-epg.org/images/1iyTvcBN_VWj_14h455T8hSTdKSis9pn8W2dNzOMHJMnOeLs7bMDLRhGFsJKsiEz2kENNY-YxmZGY5vAsOlAbV6IfjyMIxDXXdtC_Z2ORVdElTWNdZ-58A
 DK: CARTOONITO  ->  https://iptv-epg.org/images/kXJ2miFJe4t6dMfEmIIWllKJj0h5wvN99SuUny1Um0ea0oQEvwQmcroZCyY-mRuwpgrP5Jr_MXoIAw-fz4frWoUMr5EodppBgmhvL6Wi_sCXB1Cd
 DK: DANSKE KLASSIKKER 1  ->  -
@@ -146,12 +146,12 @@ DK: DR 2 HD  ->  https://iptv-epg.org/images/bDRaaA6F37H9u72C10BuZxVG1yKIRBA6IQp
 DK: DR RAMASJANG  ->  https://iptv-epg.org/images/-2Etri5y3DTEVp03acTdZXwXfIO-dW-gKEZ6JTEhB15NBALiEuZlpgBMfyngnsLXTcWezqBM_y6BEUxEgAW30ltF4x1rW0ZNSEpZNOaGSwbzIPuVfA
 DK: DR ULTRA  ->  https://iptv-epg.org/images/3C7WiRdUCa44_q0F5Z-frf17kDe9ybYS8wtYClAhrUlVHDHhWj_wz7GzKxVI8T1nMziuDMH8g_U1deDYcuzSl_LXV9BCCtuS3N0n0Ch9L8io
 DK: EUROSPORT 1 HD  ->  https://iptv-epg.org/images/v31W6vUAdpc9oyLuLrJOiRDREpjYRyAH6_OOE_Rfxpl8iFtFepw7iL5vxEl64NlqNtOhaGi4LtkbT91A6ZSL2HvfHl0Cz1eutY4yaWP45eFNmRkQ
-DK: EUROSPORT 2 HD  ->  https://s.c.dk/tvlab/tvicons/prdeurosport-2_1760010225_logo_large.png
+DK: EUROSPORT 2 HD  ->  https://iptv-epg.org/images/_wNOOQd9NLGd1kvKC1Jb97YbdvAaBJ27KGjou-SVMJOodUvDte7EBLCn84np_JXHqm0BlEq6xu5Enb4fB3V82JKHeleXDlqPbfoBTFDQWHtM9HKi
 DK: FOLKETINGET TV  ->  https://iptv-epg.org/images/p26JxJv--THRuqbqbQONJpSzpoDt9dRO_GSO_djzxDoONTzyhT5byaMoVdifppWMNMqkgGekvzm_V6v-0K5v9XdyzRCViBP14XkQYv4KKoXgAMQ8jw
 DK: HISTORY 2 HD  ->  https://iptv-epg.org/images/UrOd7Oj32rOrxXRnojBiEhDbdqa_Vc9FaUFKA48okVwqRFlQMB2CnXXw4IXD9rKvDSUUhCvZO-_NwyrX3KJL2yV6-MneSB81QM3Hi7vuf7GA7w
 DK: HISTORY HD  ->  https://iptv-epg.org/images/XX90Hy6jUUMLkMY5OQzVG9ySzf2Y1lzjsM42tkizk2vvsvm_l7976zRvJTwqo4e8f8xbviQtrWqc48tZ5MQ9BkWG4v1xVq23Nz_O9F4bDlMZ
-DK: KANAL 4 HD  ->  https://s.c.dk/tvlab/tvicons/prdkanal-4_1716292624_logo_large.png
-DK: KANAL 5 HD  ->  https://s.c.dk/tvlab/tvicons/prdkanal-5_1716296805_logo_large.png
+DK: KANAL 4 HD  ->  https://iptv-epg.org/images/RAx3DDVuKVq_13gmsMot0XjC_JDIofCe2JjiQgp4OI_osahSLJm1mHs2PrCRwAiO5af2p3fdSF0seZkHYTfckOXTRWsoqoO7_upiI_novbE
+DK: KANAL 5 HD  ->  https://iptv-epg.org/images/hy7s_ZUt99l1AFPoq1dKVz8-tQmEXzsK6ThV1jezpSQWRufrmcjT7Ewir4wlxGa1Xrt14G3Bew9EaRrwPQjxBkOUCkx-118QKCN7sExTM80
 DK: KANAL HOVEDSTADEN  ->  -
 DK: KKR TV  ->  -
 DK: MTV  ->  https://iptv-epg.org/images/eKiJnxmIJdNqgtFoGOZhN69lc5OCRLFgYtf9IL5TqOKbYJLV38XkqTR-SjHmPArIuiPDx4CX9ZC96QUSJ9PYp6rf1mPmDDuY3-vekGU
@@ -166,7 +166,7 @@ DK: PARAMOUNT+ MOVIES  ->  -
 DK: SEE XEE HD  ->  -
 DK: SF KANALEN  ->  https://images.open-epg.com/x1921.png
 DK: SKY SHOWTIME 1 HD  ->  https://iptv-epg.org/images/M78fyRXazc4epYAe-HutIZEJvLaPh9eg0f8E4umNN77Pf-sjDralWWT1i8PYmX0eQCGEaSu8bYl4RciciMX-Lx8a-eGgBiWLUAPnQqg9qURkc-NZ9oc
-DK: TLC HD  ->  https://s.c.dk/tvlab/tvicons/prdtlc_1719310503_logo_large.png
+DK: TLC HD  ->  https://iptv-epg.org/images/Ubbcd8GEd1ia7cg0EdaXuZ7vQz1-jfwYSEi5hqYzmXZNpOeYsGYHx_JVpyz2WP2J9M0OmCeWM4qf0_srideKUs60U5YwEMkFyNhLXxQ
 DK: TV2  ->  https://s.c.dk/tvlab/tvicons/prdtv-2_1679917695_logo_large.png
 DK: TV2 BORNHOLM HD  ->  https://i.c.dk/tvicons/db318_tv2bor_large.png
 DK: TV2 CHARLIE HD  ->  https://iptv-epg.org/images/AFuYIP0dENSEggKV2FfJfr4oyTOXfOyVCmgzSnNppP39bBKI18_8A9Lf3MLYfeEq1cr6yV7bZJTE1nnLEeqLGJvcLlAQd3KT6ld4gTQMpQsKOOfM
