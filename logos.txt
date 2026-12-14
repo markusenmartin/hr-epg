@@ -357,7 +357,7 @@ HR: VTV VARAZDIN HD  ->  https://ssc.a1.hr/ITV/pictures/logos/VTV.png
 HR: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/fox-life-hr.png
 HR: YU HBO 2 HD  ->  https://iptv-epg.org/images/dNg6r1p8PFC6p73y9sd5tAd2qhjoBSrcMkjfZbF3M1dvz_EnJKi7nGG5CqByqqop4T3CcLbq3zCz7AYc-Ap4o9I0GbeNna25j1QHBXKh
 HR: YU MINI TV  ->  https://iptv-epg.org/images/gyb8sfTMrMQBE6tjYvrF4aofL-lemUsYAP8_VuoVODyaJOUU3nF1dZT7R020nEftlp2ge_AUh8v-DKqlPYnSrYTq36KtS8OjPol4J3A8xyw
-HR: Z1 HD  ->  https://iptv-epg.org/images/HbklF4peuPt3ZnIkXCHIJ-WvH14xJ-Fr_Cwd0fs3XjhS50aCWppidqXU499btmBsiqYBoUu-2k1epXJTthQIuv9i2xjaAkXcbwrvIA
+HR: Z1 HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Z1.png
 HR: ZDRAVA TV  ->  https://iptv-epg.org/images/RgmQWvLjFxuMi5AJxVR9KjgPra3R_WaOoXCG3gORHYlaEL2uU238l6ReeFmmeRpHQhFGQXitxe84ZtR1JvPxVHSO-arKM77FG8vMNVYmNiP91g
 MN: ADRIA TV  ->  https://images.open-epg.com/10115512.png
 MN: ETV  ->  https://images.open-epg.com/nologo.png
@@ -730,7 +730,7 @@ UK: BBC WORLD  ->  -
 UK: BOXNATION HD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/box-nation-uk.png
 UK: CNBC EUROPE  ->  -
 UK: CNBC NEWS  ->  -
-UK: CNN INTERNATIONAL  ->  -
+UK: CNN INTERNATIONAL  ->  https://images.open-epg.com/21501.png
 UK: DAZN 1 FHD  ->  https://iptv-epg.org/images/ARwHT63N7JKGqjV_CakNZUfH_HVuujxdkYuaPnjwIScO8WO-Jmi3rHNgAEfp8Tn-Z7ArQhCETuGKiUWqKM67WYNY7zaOzntSWNE
 UK: DAZN 1 HD  ->  https://iptv-epg.org/images/ARwHT63N7JKGqjV_CakNZUfH_HVuujxdkYuaPnjwIScO8WO-Jmi3rHNgAEfp8Tn-Z7ArQhCETuGKiUWqKM67WYNY7zaOzntSWNE
 UK: DAZN 1 SD  ->  https://iptv-epg.org/images/ARwHT63N7JKGqjV_CakNZUfH_HVuujxdkYuaPnjwIScO8WO-Jmi3rHNgAEfp8Tn-Z7ArQhCETuGKiUWqKM67WYNY7zaOzntSWNE
