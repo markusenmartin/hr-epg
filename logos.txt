@@ -357,7 +357,7 @@ HR: VTV VARAZDIN HD  ->  https://ssc.a1.hr/ITV/pictures/logos/VTV.png
 HR: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/fox-life-hr.png
 HR: YU HBO 2 HD  ->  https://iptv-epg.org/images/dNg6r1p8PFC6p73y9sd5tAd2qhjoBSrcMkjfZbF3M1dvz_EnJKi7nGG5CqByqqop4T3CcLbq3zCz7AYc-Ap4o9I0GbeNna25j1QHBXKh
 HR: YU MINI TV  ->  https://iptv-epg.org/images/gyb8sfTMrMQBE6tjYvrF4aofL-lemUsYAP8_VuoVODyaJOUU3nF1dZT7R020nEftlp2ge_AUh8v-DKqlPYnSrYTq36KtS8OjPol4J3A8xyw
-HR: Z1 HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Z1.png
+HR: Z1 HD  ->  https://iptv-epg.org/images/HbklF4peuPt3ZnIkXCHIJ-WvH14xJ-Fr_Cwd0fs3XjhS50aCWppidqXU499btmBsiqYBoUu-2k1epXJTthQIuv9i2xjaAkXcbwrvIA
 HR: ZDRAVA TV  ->  https://iptv-epg.org/images/RgmQWvLjFxuMi5AJxVR9KjgPra3R_WaOoXCG3gORHYlaEL2uU238l6ReeFmmeRpHQhFGQXitxe84ZtR1JvPxVHSO-arKM77FG8vMNVYmNiP91g
 MN: ADRIA TV  ->  https://images.open-epg.com/10115512.png
 MN: ETV  ->  https://images.open-epg.com/nologo.png
@@ -454,7 +454,7 @@ RS: DUGA TV  ->  -
 RS: DUNAV TV  ->  https://mediasb2c.mts.rs/medias/a8ed59a98588c12059a9aa3fd6fc1b5b.png?context=bWFzdGVyfGNoYW5uZWxzfDc5MDJ8aW1hZ2UvcG5nfGFHRmtMMmc0TkM4NE56azJNVGcwT0RBMU5EQTJMMkU0WldRMU9XRTVPRFU0T0dNeE1qQTFPV0U1WVdFelptUTJabU14WWpWaUxuQnVad3xjMjFkNDI0NGJlYTdkZjNiN2ViYzk0NDE3Nzc2YTVhOThlMjcwZjI3M2E0ZmE2ZTJiNjQ5YTNmN2UzZjQ4OTk5
 RS: E  ->  https://iptv-epg.org/images/0Q9ex4nopsUlIQ-ZJtfxt4bSIcXtAtvRe9iugYTMoIZ45zDLRmUbEcyTpAu9B1EMEz8JOQh0wYLtWNZkfl-z9rBPzgDAu0Lz8njiLvsSAP9a_wgkBibp
 RS: E!  ->  https://iptv-epg.org/images/0Q9ex4nopsUlIQ-ZJtfxt4bSIcXtAtvRe9iugYTMoIZ45zDLRmUbEcyTpAu9B1EMEz8JOQh0wYLtWNZkfl-z9rBPzgDAu0Lz8njiLvsSAP9a_wgkBibp
-RS: EKO VIZIJA  ->  https://mediasb2c.mts.rs/medias/ekovizia.png?context=bWFzdGVyfHJvb3R8MjA1N3xpbWFnZS9wbmd8YUdRMkwyaGtZaTh4TVRZd09UUTBOamN4TVRNeU5pOWxhMjkyYVhwcFlTNXdibWN8MjJlYzQ1MTgzNWE3MGRmNjRiNDk1ZjFiNmY1ZTFmMzY5ZGE2OWM4NWU3YzgyNDk0NjJkMDJmZTAyZjhiMTRlYg
+RS: EKO VIZIJA  ->  https://images.open-epg.com/nologo.png
 RS: ELITA 1 LIVE  ->  https://mediasb2c.mts.rs/medias/Elita-10-1.png?context=bWFzdGVyfHJvb3R8NDYxN3xpbWFnZS9wbmd8YUdVeEwyaGpaaTgyT0RrNU5EVTVNVEU1TlRFMk5pOUZiR2wwWVNBeE1DQXRJREV1Y0c1bnwzZTRlYjUzYzJkZmMxNWJmOTQxYmNhN2IxOGU3OGYyMTM1Yzc1OGQwMGZhZWJiZGM2M2JlMWY1ODY2ZTQyZGQx
 RS: ELITA 2 LIVE  ->  https://mediasb2c.mts.rs/medias/Elita-10-2.png?context=bWFzdGVyfHJvb3R8NDU5MnxpbWFnZS9wbmd8YUdFNEwyaGpOUzgyT0RrNU5EVTVNVFE1TURBM09DOUZiR2wwWVNBeE1DQXRJREl1Y0c1bnxkMmUyYWQ1YzMxMWZmYTBlZGZmNmI1MWUyMzU5MmE1YWRhZTgxZmE4MjE2MmI2OWU0ZmFhYzljYmU2OTlkNWM0
 RS: ELITA 3 LIVE  ->  https://mediasb2c.mts.rs/medias/Elita-10-3.png?context=bWFzdGVyfHJvb3R8NDU4N3xpbWFnZS9wbmd8YUdGaUwyaGpNaTgyT0RrNU5EVTVNVFUxTlRZeE5DOUZiR2wwWVNBeE1DQXRJRE11Y0c1bnw0ZDZkNDRlYmNjZWQ4MWE5YTI2Nzg2NjNjYjQ4NDk5ODE4YmJiZjhiMjI2NTIyOWMwZmRkMzBmZDBlODRiZTQz
@@ -648,7 +648,7 @@ RS: SUPER TV  ->  -
 RS: TANJUG HD  ->  https://iptv-epg.org/images/H1z1jmEqWSOvMyTYMRHwemMcxXaT13g2z9gxF92RQEwnQfel_6biHj5fvwnakuYZBW8rTYXbU_MeAtpnQULxk35x7DsdXzroHw1fzVAbLFwa
 RS: TLC HD  ->  https://iptv-epg.org/images/EN6Af8E2bYleeB39wfKxAfYwafw4FB4lkK41N_snjmTAXcvcx-09km7TE0sSIJBDoM8coI6uG4WqQ-JGJ9RYZQxitD83xNhrfKcVLg
 RS: TRAVEL CHANNEL  ->  https://iptv-epg.org/images/MD8tdNhSq-0PS4j3lM3mu2KoGTw8pP_SR_jx7vzOE_jvaQzOa163WSDPGBFMCAnC-yimBiiZcNorSnCvRPRQNMDQr2BDGqwLwhjMpbNHPJtEJOEYsE4
-RS: TURIZAM + TV  ->  https://mediasb2c.mts.rs/medias/Turizam-TV.jpg?context=bWFzdGVyfGNoYW5uZWxzfDU1MTR8aW1hZ2UvanBlZ3xhR1E0TDJnNE15OHhOVGt3TmpNNU1EZzJOems1T0M5VWRYSnBlbUZ0SUNzZ1ZGWXVhbkJufDliOWUxZGFjMmUwNzBmODg5NGYzM2ZhOTI2ZTlkM2RmYzJjMWM5NGYyYjhiYmE5N2FhZDIxNmEzMzA5MWZjZTY
+RS: TURIZAM + TV  ->  https://images.open-epg.com/nologo.png
 RS: TV 1  ->  https://iptv-epg.org/images/XdmiuXz-3IksGkHM7pWZ3YW5WzfK0mY7_MjE9eSYAgLEAXcxSo_ieGTAsYpEYTl5mnZXlW53CSlYfAqDfEx9N10eaAcmDX-oHxSqBtYe
 RS: TV 7  ->  https://images.open-epg.com/10115504.png
 RS: TV A  ->  https://mediasb2c.mts.rs/medias/Atv-2-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDE4MzM2fGltYWdlL3BuZ3xhR1ZtTDJneU15OHlOalF3T0RJNE16VTNNREl3Tmk5QmRIWmZNbDh5TURCNE1qQXdMbkJ1Wnd8NDZiNWUzMjA1ZDQ0YTViYzdjMzA2MjlhZjIwNDFlZGZkOTU1NTI3MjM0ZjNiNjJhYjU0YjhmNzAwNWM0NzZiOA
@@ -664,7 +664,7 @@ RS: TV RAS  ->  https://mediasb2c.mts.rs/medias/ca4b7576f80e3a79acf2a547cdcca07d
 RS: TV TEUTA  ->  -
 RS: TV VRANJE  ->  https://mediasb2c.mts.rs/medias/11d1eb2bf23a830fac09adee2d48728a.png?context=bWFzdGVyfGNoYW5uZWxzfDE2OTgyfGltYWdlL3BuZ3xhRGM1TDJneU5pODROemsyTVRjek1EQTRPVEkyTHpFeFpERmxZakppWmpJellUZ3pNR1poWXpBNVlXUmxaVEprTkRnM01qaGhMbkJ1Wnd8Y2Q1NTJhMzliNWRiZjJkYzNiNjYwNTY4OGRmOTI0NmI3OTc1MjM3Yzc0MmY3YTBiYWM3YmI2NDk2ZjFjNzc0OA
 RS: TV ZONA  ->  -
-RS: TVCG MNE HD  ->  https://images.open-epg.com/7342079.png
+RS: TVCG MNE HD  ->  https://iptv-epg.org/images/946FPuGEn1x4VcKXfDiSi5I3V3B-Lpvsnj1hdD1390AspAk7fxfEtEW5JfuXwdcUzl9B5_Zb7v040WAWKyMampkrJoOwHqrFQYvTWFXDEMmk
 RS: UNA TV  ->  https://iptv-epg.org/images/b0B-C7KiG7UVuylfIYeLFLKFVOsth4C4wpyd2K20aDJ9O9XflAfoRVQLbvrUEtHHBh-4EWKnUBC0ShzeA8lyEZiTNsLQ5xYoneV4djfx
 RS: VAVOOM  ->  -
 RS: VIASAT EXPLORE  ->  https://iptv-epg.org/images/AuSp77PiSogldaO4rWZAbOneyOdDKHED9BoEq054Qn4_JqgfhsI24VdUoyIFAtsIhlZN7AJtCqqVf6VnTYaenX9WwhKOdB9GaqjBVX5kPUIEsvWpkrE
