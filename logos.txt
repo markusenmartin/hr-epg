@@ -1,4 +1,4 @@
-BH: AL JAZEERA BALKANS  ->  https://iptv-epg.org/images/r2aFYTulUl5hb9caMYn2YAsFygcY0lR-dordcWiWGqQMcxYp0iv9CRsUD7O9LMhxy3vQqgTxbf8Wz9blu6CJCxnld2w-ZWyi7ez0SYsOkSsYZMhxEWHPGb0
+BH: AL JAZEERA BALKANS  ->  https://ssc.a1.hr/ITV/pictures/logos/Al%20Jazeera%20Balkans.png
 BH: AL JEZZERA BALKANS  ->  -
 BH: ALFA TV  ->  https://iptv-epg.org/images/6iytM478m3Pqfg5xzbUEeg7VmMvQ3c23dWu_athatxKJAiXrUD4e0DntxeS1z_OYoxxBv4HX3nWq3soP4kDT8nrQPRFrZKLHBpJWzMAhqQ
 BH: ALFA TV SARAJEVO  ->  -
@@ -118,10 +118,10 @@ DK: BBC BRITH HD  ->  -
 DK: BBC EARTH HD  ->  https://i.c.dk/tvicons/db91_bbc_earth_large.png
 DK: BBC NORDIC  ->  https://iptv-epg.org/images/URnvhwYdJXCG8Am585jINaQ2I-h38LNOuaawDJP47PEdQDmxJI4VCx1Zkc6O11NY3-j2ITANLb7PBU-gRc8DivVGf831oMDqlfDkFePIa2jpRyo
 DK: BOOMERANG  ->  https://images.open-epg.com/x866.png
-DK: C MORE FIRST  ->  https://iptv-epg.org/images/c-oJMT0hmLA7zCfBfNl2SNBvjNiAIra_pFLOxdC7BVUuLQ-qXJyQHrXwrqJbCxlR0mNo5Pk5fX-WV5jVq5FOG1XT_tmAc5sebVZJEei4AJ5H3G7X
-DK: C MORE HITS  ->  https://iptv-epg.org/images/OWoj_NW1gLynAPUG9QEyAcwOSDw0Zyzrm0QiGAz1cbqllO83bVy_4GQscOX3us6rwzrR1zMnLstuy8H7ruveeDkq5NXw2BhKdAuN6VGn9QCMkyM
-DK: C MORE SERIES  ->  https://iptv-epg.org/images/HlBpHVvUy1YonBy3NAl0-PO75U-ehFI4KDUr8ajksVfEsplLdO8m5Zoi_bi0Pcv9igMP6Z5DEawKn-yXaYoqZoOSZ5DCW5xXYhEpSnE-c3ILh8Z6-A
-DK: C MORE STARS  ->  https://iptv-epg.org/images/HNf31YxOK-ZXelLsifUINRX1psXHq09jth0RNo6oWZRrmPa6JaMtEia9OnvEndJthEhvEbXyhWLTzlxb6vAzPEmrb1NCeUFvAiQFxacmqn2yrUIg
+DK: C MORE FIRST  ->  https://i.c.dk/tvicons/db155_c_more_first_large.png
+DK: C MORE HITS  ->  https://i.c.dk/tvicons/db156_c_more_hits_large.png
+DK: C MORE SERIES  ->  https://i.c.dk/tvicons/db158_c_more_series_large.png
+DK: C MORE STARS  ->  https://i.c.dk/tvicons/db159_c_more_star_large.png
 DK: CANAL 9 HD  ->  https://iptv-epg.org/images/AXSn6EITlb7Oh0o58RadJvvxLYtPecZGoZq6AIlzTQkdiKjMe0iHxgo_Dlun6t3JDAVTRRPu7RD5WcpnK-Td-ucgTRnDQ68_m5XktysNTfo
 DK: CARTOON NETWORK  ->  https://iptv-epg.org/images/1iyTvcBN_VWj_14h455T8hSTdKSis9pn8W2dNzOMHJMnOeLs7bMDLRhGFsJKsiEz2kENNY-YxmZGY5vAsOlAbV6IfjyMIxDXXdtC_Z2ORVdElTWNdZ-58A
 DK: CARTOONITO  ->  https://iptv-epg.org/images/kXJ2miFJe4t6dMfEmIIWllKJj0h5wvN99SuUny1Um0ea0oQEvwQmcroZCyY-mRuwpgrP5Jr_MXoIAw-fz4frWoUMr5EodppBgmhvL6Wi_sCXB1Cd
@@ -136,15 +136,15 @@ DK: DISCOVERY INVESTIGATION HD  ->  https://s.c.dk/tvlab/tvicons/prddiscovery-id
 DK: DISCOVERY SCIENCE  ->  https://iptv-epg.org/images/6XkmI3GmWwUaG2VFJdMvKhvjwEsMDKqV5q2p5eZBu4wA3n5QwDqvnboFvPOWe2P8DX0ag0PGJxBcDkobdyJincH4sFmFgNyrOXrPxaF3sWlodiczTF3Xzedm
 DK: DISNEY CHANNEL NORDIC HD  ->  https://iptv-epg.org/images/HfUJ2o0ZtIGnh8TsEDD6uVm6TqWAxK60HkvgLBH3PUQKdZXLNNoz23wPq3wOTrbiwrpc44CEAoK3LUT8GSQir-dzcEgO_ul8moLeo0owDl6jg7iIXq0q
 DK: DISNEY JR  ->  -
-DK: DISNEY JUNIOR  ->  https://iptv-epg.org/images/k8NYTs3VyvxDiVfS9ulf5lyktiDxakCvXtN4eQe_ZZALjaRGuL6Kmepxy-MtNMVW5l0nYqIuCVEiQFLJ-u4dJi598hRn_Y0z20I1TzRpIkJ8iT3c324
+DK: DISNEY JUNIOR  ->  https://s.c.dk/tvlab/tvicons/disney_junior_1549889008_logo_large.png
 DK: DISNEY XD  ->  -
-DK: DISNEY+  ->  https://iptv-epg.org/images/JcIv1uf5HP5hi8xp4DsY0QxVFMuoR9kMf_JIpoJ6yP3qdzKVBr_c9hrN9yhYvtUYhrsbzL3szNquqMvxyHIqT-ZQl5CAHaRuqG9KksWoQmfQKEQ
+DK: DISNEY+  ->  -
 DK: DK4 HD  ->  https://iptv-epg.org/images/6dTbr0tHDbh9exiMY3Iqfz-ZBJ5zz1razG9WVXvyrSfeHhkumt_gH6vwNqqK9WskzN7LYWoRxJ62rPUJjHfXAgt2gsm6D-kEp5E_Ejw
 DK: DR 1  ->  https://iptv-epg.org/images/X2ttM9pVAWWT8SZcZbFHWHyyXV4vTX_GsFdYrRJ1z3z-cVYfrtOjWWIM6dv7AJqZeuLLVVX7lFFb3rEX2e1ZIjHAojkU59lssg2sepg
 DK: DR 1 HD  ->  https://iptv-epg.org/images/X2ttM9pVAWWT8SZcZbFHWHyyXV4vTX_GsFdYrRJ1z3z-cVYfrtOjWWIM6dv7AJqZeuLLVVX7lFFb3rEX2e1ZIjHAojkU59lssg2sepg
 DK: DR 2 HD  ->  https://iptv-epg.org/images/bDRaaA6F37H9u72C10BuZxVG1yKIRBA6IQpN3dCvPNqZbRB4niHqX0vs_l0168JP7lN6tx38ukFgbX_MZIe81VBUohiI3jqghsT3ruw
 DK: DR RAMASJANG  ->  https://iptv-epg.org/images/-2Etri5y3DTEVp03acTdZXwXfIO-dW-gKEZ6JTEhB15NBALiEuZlpgBMfyngnsLXTcWezqBM_y6BEUxEgAW30ltF4x1rW0ZNSEpZNOaGSwbzIPuVfA
-DK: DR ULTRA  ->  https://iptv-epg.org/images/3C7WiRdUCa44_q0F5Z-frf17kDe9ybYS8wtYClAhrUlVHDHhWj_wz7GzKxVI8T1nMziuDMH8g_U1deDYcuzSl_LXV9BCCtuS3N0n0Ch9L8io
+DK: DR ULTRA  ->  -
 DK: EUROSPORT 1 HD  ->  https://iptv-epg.org/images/v31W6vUAdpc9oyLuLrJOiRDREpjYRyAH6_OOE_Rfxpl8iFtFepw7iL5vxEl64NlqNtOhaGi4LtkbT91A6ZSL2HvfHl0Cz1eutY4yaWP45eFNmRkQ
 DK: EUROSPORT 2 HD  ->  https://iptv-epg.org/images/_wNOOQd9NLGd1kvKC1Jb97YbdvAaBJ27KGjou-SVMJOodUvDte7EBLCn84np_JXHqm0BlEq6xu5Enb4fB3V82JKHeleXDlqPbfoBTFDQWHtM9HKi
 DK: FOLKETINGET TV  ->  https://iptv-epg.org/images/p26JxJv--THRuqbqbQONJpSzpoDt9dRO_GSO_djzxDoONTzyhT5byaMoVdifppWMNMqkgGekvzm_V6v-0K5v9XdyzRCViBP14XkQYv4KKoXgAMQ8jw
@@ -161,7 +161,7 @@ DK: NATIONAL GEOGRAPHIC WILD HD  ->  https://iptv-epg.org/images/nQv9Nuh8rVSyEVd
 DK: NICK JR  ->  https://iptv-epg.org/images/YI4kcPK0uuWmBhDMTc544hLGizI2sb96V2IanHtXhkCi8CKv65Mh481gGA4mv-B_UOfq61mp0Ozb94nrUGScupg1mq_uB_pcPPBqnHKgsnc
 DK: NICKELODEON HD  ->  https://iptv-epg.org/images/fp8CibSJ4aOrH6wxXfs6FUaL_c8XdCcj2OfQly8FqpxYRJGb9i9D3Wcc8Nmx7_H3vohySot0wK5-yTSvIhTPP-KAB8wNjYHnY_mBXpUU1GJivVxh_w
 DK: NICKTOONS  ->  https://iptv-epg.org/images/oYjNzFcIyYUsCj_ymVKKvPLBCin1P1lJrUgCKzx1X-aR7NTq5gUmb2syTUR2q-OaS_uic-cSQvMllEBx8hlw-VfSHA_nM2PU6rXNwFxvlnKhue4
-DK: PARAMOUNT NETWORK HD  ->  https://iptv-epg.org/images/c1GiFDmYDYXGSbLqaW2JpFiXA2pW3WAohJzp6cvnj9dXcoppXsfFEVFs8cDGio-pj4nxg4M4uEHWnBQ2V15N9g_9xMhrNdP74WAb0ndCH95-UFwINUNqxU3f
+DK: PARAMOUNT NETWORK HD  ->  -
 DK: PARAMOUNT+ MOVIES  ->  -
 DK: SEE XEE HD  ->  -
 DK: SF KANALEN  ->  https://images.open-epg.com/x1921.png
@@ -228,10 +228,10 @@ HR: ARENA SPORT 6 HD  ->  https://iptv-epg.org/images/XFEs3rV22DNFZZcvOUE55q8X0p
 HR: ARENA SPORT 7 HD  ->  https://iptv-epg.org/images/cVGD9_O8KIYcFbU_Kts_SGkOEgDUT1TD0eXyG2t0PTzl-b2MCGkTwVxa7jnTBweL1-6sdxGt5vxhum0cewFbPCDzvMG3AhzE_RNzeOYM4CCmo9ebTg
 HR: ARENA SPORT 8 HD  ->  https://iptv-epg.org/images/lsB616GZQz8Kywoo0z6HwvYdGPydm9MVPD2RUcgX9rbo7ENIsQM6DCEyNUwf7vDrh-9_6JGT8K6Wvsxt1Fjihq5iRNwPsphEBY0n-qipH1mLDRR9ow
 HR: ARENA SPORT 9 HD  ->  https://iptv-epg.org/images/4pMUFDi7r3pZ-UO12j6SYT0PQjgG83H0IsPTU5PC8Ua-0zvFEOr6WALEVqwCx8BoqPl3vSd7GFebDjE6rH4DxPL_HEewpHj10JtL8e0IbhE8uVRHpQ
-HR: AURORA TV HD  ->  https://iptv-epg.org/images/d6Qd5Oevxp5DKNXFmMoAS1XEJyf_9MuH7YmGjF6qWNVNORUCz3qrFC-oXhdxASryTOEphDECMWbuk0HJYokvb9UmYpnxwldSk52z47lnjzoSiw
+HR: AURORA TV HD  ->  https://ssc.a1.hr/ITV/pictures/logos/aurora_tv.png
 HR: AXN ADRIA  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN.png
 HR: AXN SPIN  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN%20Spin.png
-HR: BABY TV  ->  https://iptv-epg.org/images/P38gXKR47-ke2T4Eky0bI9GQGATF5cDPGEXd2X2kjIfpN8-hPwNKqkwJL_U2ZLOPQZOp43kmFeqW485VI8pLXkIav0Nt5GCONVPPNWElLb0
+HR: BABY TV  ->  https://ssc.a1.hr/ITV/pictures/logos/Baby%20TV.png
 HR: BBC EARTH HD  ->  https://iptv-epg.org/images/DZuNWqP6ahD6m9gKzPhBHGgDF15-KHiIXl3bJU_PGzCkllPCng3OfhSl3H2b67pw5ERjatTLhfomL-Hz7h_ZhRtAaP5NXz7Rhym74SrV8nmCuA
 HR: CINEMA FHD  ->  https://images.open-epg.com/17870.png
 HR: CINEMAX  ->  https://iptv-epg.org/images/G8JOqYUQ9it_P850QALD_ylURFzf5G6vUBmdsBjtJ_VcQcdMHsWfpUnUkoGmscF7plDnYClOTCfjM6c7nCaAAr3Sbs4OS526WfP_LT0PojNY
@@ -277,7 +277,7 @@ HR: HRT 5 HD  ->  -
 HR: HRT DOCUMENTARY FHD  ->  -
 HR: HRT INT HD  ->  https://iptv-epg.org/images/UGwd93OGhUM4mrZoJpVaWTB-v7TlNohRd6A5owUHvgS_MfAgNQqNsuEQrZ2RXB-M-Vg5e-_mMS928ohsYOfOkJoxV8cV6nGoLuxAqoocIU0_HXdA
 HR: INVESTIGATION DISCOVERY XTRA HD  ->  https://images.open-epg.com/nologo.png
-HR: JABUKA TV  ->  https://iptv-epg.org/images/BrnTJMzaGGuNNNMhL5k_vp-7m3e6jzjuCPxHKfHBU8vmd3vhKpqtcNtW_RDV65aH7pb6ZAh5oVHJO2zPhPDDtN2_yIoBtvbz85TcT4tw40uw7w
+HR: JABUKA TV  ->  -
 HR: JADRAN TV  ->  https://iptv-epg.org/images/fMBEihEMMT-UGdacPtpu_QW9IfWvaS9OeqHIAXw1iWXwQsJaOMLnq6Y2RjQVPPy6KIH0SlqxdeY95cXClfFzf9YWGMyWpPldkxnhxiR8G14KDA
 HR: JADRAN TV FHD  ->  https://iptv-epg.org/images/fMBEihEMMT-UGdacPtpu_QW9IfWvaS9OeqHIAXw1iWXwQsJaOMLnq6Y2RjQVPPy6KIH0SlqxdeY95cXClfFzf9YWGMyWpPldkxnhxiR8G14KDA
 HR: JUGOTON TV  ->  https://iptv-epg.org/images/MxR8nJtHoGD9ONjXvIcC7h3A3AClbTYYTvG9u7x0ysmNqjWfWICI6znpYkq6mg8pskSWikgDExouT0tzBFopvHPi-iYd3cqlJkZE-XJ9H4ty
@@ -340,7 +340,7 @@ HR: TELEVIZIJA DALMACIJA  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.
 HR: TLC HD  ->  https://ssc.a1.hr/ITV/pictures/logos/tlc.png
 HR: TNT KIDS TV HD  ->  -
 HR: TRAVEL CHANNEL  ->  https://images.open-epg.com/18075.png
-HR: TREND  ->  https://iptv-epg.org/images/6SDwyUiPZHGsJqWDnGcHAN5ysRY5KSulQlpNz4dN6jOU2Mo4XuQltsDcAVcgvP5YpVOTNuw9cgB-Ndl9EgIwoNrTHbg_aDul9eBE9cG0Hn0b
+HR: TREND  ->  https://ssc.a1.hr/ITV/pictures/logos/trend_tv.png
 HR: TREND TV KARLOVAC  ->  -
 HR: TV BANOVINA HD  ->  https://images.open-epg.com/10132750.png
 HR: TV DALMACIJA HD  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
@@ -357,7 +357,7 @@ HR: VTV VARAZDIN HD  ->  https://ssc.a1.hr/ITV/pictures/logos/VTV.png
 HR: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/fox-life-hr.png
 HR: YU HBO 2 HD  ->  https://iptv-epg.org/images/dNg6r1p8PFC6p73y9sd5tAd2qhjoBSrcMkjfZbF3M1dvz_EnJKi7nGG5CqByqqop4T3CcLbq3zCz7AYc-Ap4o9I0GbeNna25j1QHBXKh
 HR: YU MINI TV  ->  https://iptv-epg.org/images/gyb8sfTMrMQBE6tjYvrF4aofL-lemUsYAP8_VuoVODyaJOUU3nF1dZT7R020nEftlp2ge_AUh8v-DKqlPYnSrYTq36KtS8OjPol4J3A8xyw
-HR: Z1 HD  ->  https://iptv-epg.org/images/HbklF4peuPt3ZnIkXCHIJ-WvH14xJ-Fr_Cwd0fs3XjhS50aCWppidqXU499btmBsiqYBoUu-2k1epXJTthQIuv9i2xjaAkXcbwrvIA
+HR: Z1 HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Z1.png
 HR: ZDRAVA TV  ->  https://iptv-epg.org/images/RgmQWvLjFxuMi5AJxVR9KjgPra3R_WaOoXCG3gORHYlaEL2uU238l6ReeFmmeRpHQhFGQXitxe84ZtR1JvPxVHSO-arKM77FG8vMNVYmNiP91g
 MN: ADRIA TV  ->  https://images.open-epg.com/10115512.png
 MN: ETV  ->  https://images.open-epg.com/nologo.png
@@ -385,7 +385,7 @@ MN: VIJESTI TV HD  ->  https://images.open-epg.com/nologo.png
 MN: WOW TV  ->  -
 RS: 24 KITCHEN HD  ->  https://iptv-epg.org/images/awFt7X2sKg4GJyB6FVZDDrVKlftn6jn-S-r5jrOAVe6fyEh9gCn2Mm77YLfZwbPsr7qVb8afSIooa7WjyhG3lcMDEoSznuYIzuxiseIL4oXAjQ
 RS: AGRO TV  ->  https://iptv-epg.org/images/-JCde1cHWppXDm8l_TOW0ovZ6FMlebQ3JXq2yMyV5_sRcJTUrJAOzdc3RRrkPC0cX-nkRTs1h2YPx5EghrDQk6JTWvwXyM77ufLj7sygyg
-RS: ALJAZEERA  ->  https://iptv-epg.org/images/ahuYKEJhS1BaeqSaURnZuaTxRcFP_xRxRYoVNxFiuaXFazSHxj7-HcuOKk3xX6NwBFQIcmcfcyhGk6IL0N4m5FnTePmmf2cQyHKkQy_sjWMjT2g
+RS: ALJAZEERA  ->  -
 RS: AMC HD  ->  https://iptv-epg.org/images/xc0CVMgIoUYhsNYPpy6Wv5uUHRhEZ7Hcs1-R71igztLadj4fCqxZjzhe56d095N4f4nTBLHwa295AsohWEkfTF9VbieNntyQsL8IAQ
 RS: ANIMAL PLANET HD  ->  https://iptv-epg.org/images/vRVNCp-pCceSLh9Q7qC6E7odShdPijaYuae6YWOXBC5PfoV0dklxQY48Csr9JBKZOpcIdjdZGMZ7_rGzvIUTvf7d7IgmopI_XkabEyeQvdgSgoYNRA
 RS: ARENA ESPORT  ->  https://iptv-epg.org/images/rD4zTVnF63JcepJkkNXCOwbTsgDfBzGhs6ASJO2vmMfR4yEOCyoAvszj1ZaT_lrsi6ZdZ1ronSG_x_qJ-TrEOlG9hLU1GIu1etSy9dyNDglE-xo8
@@ -442,7 +442,7 @@ RS: CRIME & INVESTIGATION HD  ->  https://iptv-epg.org/images/12nuYTejxWX3OLHVf_
 RS: CRIME & INVESTIGATION NETWORK  ->  https://iptv-epg.org/images/12nuYTejxWX3OLHVf_G89i4yMYU0IJ8Z6hHe7SI6Ao-_tKMoGxQq9Y0B7jRnBbgTZzeaF6MCkVzceia_aLBH5PybK6_rWSgScIoVnmeN3mqrRntB6RG59oY2VrWeSA
 RS: DA VINCI LEARNING HD  ->  https://iptv-epg.org/images/K_YLm-RuyKYu3uLCcwz12gPTKe0FP3b7RfdFu_7ijKpnLYRWKaaQ5CVZMU_08rkd2KCdSK3Pur8cTgrBcCLG9WdJe3KsXuq4ugrcmuOUCZ-V3NsOGY8iHw
 RS: DISCOVERY CHANNEL HD  ->  https://iptv-epg.org/images/RuCYqfMX5mNmmTR3Tj9qCG4TuHi-B3gf0xjAOm6_eyKQSXfp8AmFGhSH93GRQhhS5iYlDnxUlOJb2Bc3OCCRpjT0VUtoCo6UltqLlgOM1TvCXxr_HS-ZkOk
-RS: DISCOVERY SC HD  ->  https://iptv-epg.org/images/eBEfSPEaNcRCqvicG0S-t6F8AkU4F-GXWVvj8VysHfM60ZDm7Q7kub8oCHILSUyz_E_z0BPtNDNsL_ZCWJfAHdVVEIEgY_cQryv76IC1seHgdxRtzl3VgF9f
+RS: DISCOVERY SC HD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/discovery-science-rs.png
 RS: DISNEY CHANNEL  ->  https://iptv-epg.org/images/AYYUQfZDMxEyOIgEcGn3917E9I1quDsqPUM02Ces2uiGyt-N2rXMjbjwKiGCI44vDhbYoyeJtuTFV1bKDrMdX6F-i0XEi3d7N3XBmDixvtesaauWJ6Q
 RS: DIVA HD  ->  https://iptv-epg.org/images/AzM3HNvNcyPh9M6KtAIIrpovcFfybY6GUlP0r6-K7NKlh2gYFixXDtjn7K6YvFzaS1qYR_KqzR9m0qAwF0OSwYdqWL0JAbH2kub3_A0
 RS: DIZI TV HD  ->  https://mediasb2c.mts.rs/medias/dizi-logo-300x169.png?context=bWFzdGVyfGNoYW5uZWxzfDExNzk4fGltYWdlL3BuZ3xhR05pTDJobU5pODBOell4TWpBd05UQTRPVE14TUM5a2FYcHBMV3h2WjI5Zk16QXdlREUyT1M1d2JtY3xmOGMyMGVkNjQwZjgyYjllOGQ4NjQ2MGQwZTQzYjZkY2ZkYmZkZGEyOGRiYWFkNWM2NmU2MmMwZjM1ZThiYjZh
@@ -468,7 +468,7 @@ RS: FAMILY  ->  -
 RS: FIGHT NETWORK  ->  https://mediasb2c.mts.rs/medias/44953350fc40339b7fff2e09d4dde6d5.png?context=bWFzdGVyfGNoYW5uZWxzfDQxNjR8aW1hZ2UvcG5nfGFEbGhMMmd6TWk4NE56azJNVGd3TmpFeE1UQXlMelEwT1RVek16VXdabU0wTURNek9XSTNabVptTW1Vd09XUTBaR1JsTm1RMUxuQnVad3xhNjRiYzIzNjY3ZjRkY2NhYTNiYWMxOGVjMmE2MmFhZDc2ZGFjZmVkNTFhMTFlODBkYzhjODc0Zjk4MjlkZThi
 RS: FILM KLUB  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/film-klub-rs.png
 RS: FILMBOX EXTRA  ->  https://iptv-epg.org/images/pmdlQjYaRVg7tEhHd2W0ePMZ-f1YOM35fcL9wcFifcvVjKQTiOz4OY3C7idsUVilb90Fz80LLHctLPFsDluoVGXCTUYXyxsgSA91RT02HG_dYdL6xw
-RS: FILMBOX PLUS HD  ->  https://iptv-epg.org/images/1A3Kelcr_WHBVyUeOSMHNN-wPYUhAtVlzkuXeyXSYpLzXLfPKsd0eSY-y9GoGT4YfJ5Wo2MlqHvpnIio0dI4fmAEfNfrq8QmNpyy4o56K4QF02oCfQ
+RS: FILMBOX PLUS HD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/filmbox-plus-hr.png
 RS: FILMBOX PREMIUM HD  ->  https://iptv-epg.org/images/8rSufM0gEOdEzTkZa7V3sL8ejPb7QmfW4JaiQmc1OQ5pbT-N0mZtffzzhwPJfzbBfQJdRvP0cOks_y_hQb4-CnXxSkybrUhf8VlcCVYB4qpAe8ZCBGft
 RS: FOOD NETWORK  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/food-network-rs.png
 RS: FOX LIFE FHD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/fox-life-rs.png
@@ -521,7 +521,7 @@ RS: NOVA FHD  ->  https://iptv-epg.org/images/Hs38U5WAnmiiqXo7QjjujG7fEorE2tN53T
 RS: NOVA HD  ->  https://iptv-epg.org/images/Hs38U5WAnmiiqXo7QjjujG7fEorE2tN53TnSt_zGJASTsHfJWJKvf65L9WpmQolvlMrOMttFWzz6__U29jQgBxsFNxvTnmyRdWT8G7okyPk
 RS: NOVA S HD  ->  https://iptv-epg.org/images/f-LUmeSmobYQpCa5COZwsMt_ECD3JRK-My07105bLMzsmKbHxtHqVZM0B3_c599c8vf7zKhVo6nYMmWlf73KmspZvZqggg2w67YX0IEi
 RS: NOVA SERIES HD  ->  https://iptv-epg.org/images/rYZ_-4l70E6p4_VCHzrfMf6aNLzWNHhcieg5LappTR2CfSi2JJME8PQPbifdbsfzTeQZljv5st7iwxWsHRCxVsdiNOs7qotSJtaxCJbm9c96kf8
-RS: NOVA SPORT HD  ->  https://iptv-epg.org/images/zmKjfmY7tDnum-aytbN33HgyrepmfWkHr9ceMsS9vVzeYlxgqn-7jOST6jAoN4GRoH3Cq33366xiHx8K9rx2mQrl7K_U_6GdbSrJQhKqE5PjTQ
+RS: NOVA SPORT HD  ->  https://images-web.ug-be.cdn.united.cloud/2025/03/25/14/26/34/xl_sport_light.png
 RS: NOVOSADSKA  ->  https://iptv-epg.org/images/3R4M0tezsIWuzYpw6ZMJPuxFt18Sg3nmIypBZsR4NN0lUIf6sGk0gr9_qorpOW4gfMrGhinxyfNq2OJx_st-FOO6iA1fCrTdoRLcLYp-oyj_ONZnVw
 RS: ONA TV  ->  https://mediasb2c.mts.rs/medias/ONA-TV-LOGO-200x200px.png?context=bWFzdGVyfHJvb3R8MzY2OXxpbWFnZS9wbmd8YURrekwyaGhNQzgwT0RRM05UUTFNVGcxTURjNE1pOVBUa0V0VkZZdFRFOUhUeTB5TURCNE1qQXdjSGd1Y0c1bnwwNzJjNjA4YzNhMTU4ZmM3ZTAxZTRkNmFmNzUxMThlY2I2NzhiYTdlYzgwODViNmQyN2U5ZWIxOTQ4OGY5NWJl
 RS: PALMA PLUS  ->  https://iptv-epg.org/images/RknOav-4KTIUm0CWypDgzlh40VQD0Xzd9vGnH-RB5k174pEWTHNBmMUlfKt7t_vXE5p0dIkKM-5FljIwIfC1byJ3DASlcg5lG9k6iDjPQ0tSIi0W
@@ -578,7 +578,7 @@ RS: PINK ZADRUGA 1 HD  ->  -
 RS: PINK ZADRUGA 2 HD  ->  -
 RS: PINK ZADRUGA 3 HD  ->  -
 RS: PINK ZADRUGA 4 HD  ->  -
-RS: PLANET EARTH  ->  https://iptv-epg.org/images/OyBGgF96p1lv0lHBDfMWJirTFMz_16FP18nV2BnmGbjXhc1mqDEgtD7ncqtqp-HL77gTTpJXwFQko12OErJvcPqxF7ww2RdtPvrZfQDV65_K992t
+RS: PLANET EARTH  ->  -
 RS: PRVA 1  ->  https://iptv-epg.org/images/QI-iiDfAaUehMBiQnH9xR5GFVeZqTcJH2vlESSkRAr4QrXd-z5uB4H4_5XHGII83Vzu-fK6MzzBmEu9eUANZ65H8YCiyDRl6RtRfpSI
 RS: PRVA 1 FHD  ->  https://iptv-epg.org/images/QI-iiDfAaUehMBiQnH9xR5GFVeZqTcJH2vlESSkRAr4QrXd-z5uB4H4_5XHGII83Vzu-fK6MzzBmEu9eUANZ65H8YCiyDRl6RtRfpSI
 RS: PRVA 1 HD  ->  https://iptv-epg.org/images/QI-iiDfAaUehMBiQnH9xR5GFVeZqTcJH2vlESSkRAr4QrXd-z5uB4H4_5XHGII83Vzu-fK6MzzBmEu9eUANZ65H8YCiyDRl6RtRfpSI
@@ -740,8 +740,8 @@ UK: FOX NEWS HD  ->  -
 UK: GEO NEWS  ->  https://iptv-epg.org/images/BZrvtQd_bcF48n3quK6GDXeu3hMEMVydAyAqxILwlfClF1H7Dz_E8RBimrhj55azmHYpBScg0Rt-s0y_n4v8vhcj3GZ7pUHZ-cB4vQ
 UK: HORSE COUNTRY  ->  -
 UK: LFC TV  ->  https://iptv-epg.org/images/Tzr0d8gQsniQUHaOvNLXmIhlff16z-Bne0Z8hAZ3s0Z1Au__ouc7eki-K1HdUBmTsNgyT65QzEySONBoFzoBfpGSZ_mIGI7edLc
-UK: LONDON HD  ->  https://iptv-epg.org/images/kb_j-cC4Dfbjw4Qi5ruCxulKloj4YjdAWtQca2RMBnMLfyEE4tKekru3lutPdX9MZDcy_4YSpa_LV8vu9MUqgyHNOMNfyqO5m3BdpMqRKw
-UK: LONDON SD  ->  https://iptv-epg.org/images/kb_j-cC4Dfbjw4Qi5ruCxulKloj4YjdAWtQca2RMBnMLfyEE4tKekru3lutPdX9MZDcy_4YSpa_LV8vu9MUqgyHNOMNfyqO5m3BdpMqRKw
+UK: LONDON HD  ->  https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb5090.png
+UK: LONDON SD  ->  https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb5090.png
 UK: MUTV HD  ->  https://iptv-epg.org/images/oaUkp_lpcbO3xXeAKZC7nOafR_gmjYWPggIB9A5GgR6wPV64WIbteM5gwTYwG4NsPeOkos3Euf2XUFRYCrP3vjIBSBAEovox_A
 UK: PREMIER SPORTS 1  ->  https://iptv-epg.org/images/VsBJNCKh5njVA8yqCbsv1IDJej21LpEn5TTYZ5J1elya23QSzdayx8Th5FWJ-oiTElDt4wVKJtxie_nlBZPwiZbgGyPpA-d1CQzsh37CJqYANHE
 UK: PREMIER SPORTS 2  ->  https://iptv-epg.org/images/VP5ON_jJRTGtCV5z6Zw1OYqJQO7nCYxDKwrVP1YmKzaP4e9-6giVJw2rFFzpBhmUZ9A1lPgKgm2TZOODElatlWmzTK8zbsw7_YL7WCSP0v7ZXHk
