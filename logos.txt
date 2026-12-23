@@ -354,7 +354,7 @@ HR: VIASAT NATURE  ->  https://iptv-epg.org/images/VzYMhHIMjdSVv0BTY7xtbRtmAgNJz
 HR: VINKOVACKA TV  ->  https://iptv-epg.org/images/Y1Ij-OfQl9N8NvHC1973kQcRGHTm5INAb6YDqnp8_uB8eIClnVrQO0pZDxneGfoy6sGDL70Q8Rct97KBqGCrBJU42wT-Of1h-FYS6n2kYK39CHmczukj4g8
 HR: VTV  ->  https://iptv-epg.org/images/-F_ELMn6TpXWmiI2wa8Lsskoj-4PuL2IeZyM5bwdNymhUJBd9MPZMnO7AGC0GueNSaYelQIy35KWTJtRHs6x0-BF3biREX0Z4bgYVSs
 HR: VTV VARAZDIN HD  ->  https://ssc.a1.hr/ITV/pictures/logos/VTV.png
-HR: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/fox-life-hr.png
+HR: YU FOX LIFE  ->  https://iptv-epg.org/images/3gz8RVRyTSNyDzaz_GJYp7VXSFocyQt5CwfhV1D-jC1Nv-DXUu5pLXLTFFYKbewcULabf9NACrGCBV0
 HR: YU HBO 2 HD  ->  https://iptv-epg.org/images/dNg6r1p8PFC6p73y9sd5tAd2qhjoBSrcMkjfZbF3M1dvz_EnJKi7nGG5CqByqqop4T3CcLbq3zCz7AYc-Ap4o9I0GbeNna25j1QHBXKh
 HR: YU MINI TV  ->  https://iptv-epg.org/images/gyb8sfTMrMQBE6tjYvrF4aofL-lemUsYAP8_VuoVODyaJOUU3nF1dZT7R020nEftlp2ge_AUh8v-DKqlPYnSrYTq36KtS8OjPol4J3A8xyw
 HR: Z1 HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Z1.png
@@ -423,7 +423,7 @@ RS: BALKAN TV  ->  https://iptv-epg.org/images/1E7MRJJDoolXTqkQWd-ceoASO4GT1Y0Xl
 RS: BBC EARTH HD  ->  https://iptv-epg.org/images/93map2RryjlnC0O-SqmwCaXf_uqRSxNY9WHSCXJ9yE5ZLsJ1fHFukc90Vq87A_Ab44FSZ0FC8JWwn-IqU5rbHVqviPav1wAxsy8HHwrMCNOP
 RS: BLIC TV  ->  https://iptv-epg.org/images/LEI3F-T94MbcrkqW5COaKuv-KzgH-rxWRxAyhjdqPPgbXDT_3bb0kWxlsDneFbLpkjol94V3URszgVB1NN282WcGEdVtxEVII-eyKOd8dg
 RS: CARTOON NETWORK  ->  https://iptv-epg.org/images/_0CehUofSwXhV_UGLNKaVJMT1piOdQFSE9Q9-uDG4X28i0F3fD8J_EIo7BOWQ9rm8ho-StNTPzyz1gkQd2s7mco6nw1zXtNHy4UZ1aUSI8_NBYpVJGaV
-RS: CBS REALITY  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/cbs-reality-rs.png
+RS: CBS REALITY  ->  https://iptv-epg.org/images/r42nO02Im9pGX_62wBRiY3iW9tyQEkmWJ0QMCEbvr9e1wFCvGO2IJbaC6mhVDpK4pS2xLvn-4dQK7bW402pu4UumG2CMwGClp8O0ApF66C7VMQLIfS6Gn7YFG3inodruVVKEHnP-OBKU8zoj5ZHM_s-6VEI5KTIWcScg
 RS: CINEMANIA  ->  https://iptv-epg.org/images/P-s8RUDYIEwunTGTgC3mJyJo-M-Pp9SH76c1HDEfAfm_TOPNMnNPGo9KHItFsHM2nrDCRBFKudEqOzOb1HCO9oWh2T3poOeostXf6wuct3YIBA
 RS: CINEMAX 2 HD  ->  https://iptv-epg.org/images/wFRrEezACRbDZmZKDd96FAbAo3odkj9vcmEeWXFf-g_C8QWMFQx3PrvHiyPB2ObAuqsEDj2uuZSw0i0RbbqrJyMJmyzk15Oddvy8xfD_bjQ7
 RS: CINEMAX HD  ->  https://iptv-epg.org/images/QFB1XgTkSVNdlc0mKx_7Y6zl1ua3j7cXveeg7n8TFI7iDmh-sPyggIG5ywgPH97Egzi6eTv_gyjruQEEwynu_z7MXNyZQI7PROMJpJ2Xnbs
@@ -471,7 +471,7 @@ RS: FILMBOX EXTRA  ->  https://iptv-epg.org/images/pmdlQjYaRVg7tEhHd2W0ePMZ-f1YO
 RS: FILMBOX PLUS HD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/croatia/filmbox-plus-hr.png
 RS: FILMBOX PREMIUM HD  ->  https://iptv-epg.org/images/8rSufM0gEOdEzTkZa7V3sL8ejPb7QmfW4JaiQmc1OQ5pbT-N0mZtffzzhwPJfzbBfQJdRvP0cOks_y_hQb4-CnXxSkybrUhf8VlcCVYB4qpAe8ZCBGft
 RS: FOOD NETWORK  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/food-network-rs.png
-RS: FOX LIFE FHD  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/fox-life-rs.png
+RS: FOX LIFE FHD  ->  https://iptv-epg.org/images/3gz8RVRyTSNyDzaz_GJYp7VXSFocyQt5CwfhV1D-jC1Nv-DXUu5pLXLTFFYKbewcULabf9NACrGCBV0
 RS: GRADSKA TV  ->  https://images.open-epg.com/10115271.png
 RS: HAPPY REALITY  ->  https://mediasb2c.mts.rs/medias/4d9873767a4460180f7b4239dfc5e896.jpg?context=bWFzdGVyfGNoYW5uZWxzfDE1Mzk5fGltYWdlL2pwZWd8YUdObUwyZ3hPUzg0TnprMk1UYzNOell3TWpnMkx6UmtPVGczTXpjMk4yRTBORFl3TVRnd1pqZGlOREl6T1dSbVl6VmxPRGsyTG1wd1p3fDkxM2ZmMzYxODdlNWE0YjdmN2FmZjAxZGQ2Njc2MTE5OTRlYWE4MzRlNGQ4ZDA2ZDJmZGQ2ZGYyNDMyMWRiZTk
 RS: HAPPY REALLITY 2  ->  https://mediasb2c.mts.rs/medias/73eb3650e744b4bfaa6fdf5768626289.jpg?context=bWFzdGVyfGNoYW5uZWxzfDE2Njk5fGltYWdlL2pwZWd8YURjNEwyZ3hPUzg0TnprMk1UYzNOemt6TURVMEx6Y3paV0l6TmpVd1pUYzBOR0kwWW1aaFlUWm1aR1kxTnpZNE5qSTJNamc1TG1wd1p3fGE2NmNiMTIwNWVlMTY2NTBmYjUxOWYxYzNhMjNkNmUwZjg0NDY3MzgwMWUyYzM3NzI5MTdlY2JkNzRlYjdhOWM
@@ -674,7 +674,7 @@ RS: VIKOM  ->  https://images.open-epg.com/nologo.png
 RS: WORLD FHD  ->  -
 RS: YU BOOMERANG  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/boomerang-rs.png
 RS: YU FOX CRIME  ->  https://iptv-epg.org/images/gmoREsggjCfmVqNGtuYbBML4viF7byhlkRU7fkjUxSQ5JFYUNvoAT012H5bzKyxNnHwmRg7hH7lICSqi5HhmxoVrph9aua9AQ53qVNOpPqvyug
-RS: YU FOX LIFE  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/fox-life-rs.png
+RS: YU FOX LIFE  ->  https://iptv-epg.org/images/3gz8RVRyTSNyDzaz_GJYp7VXSFocyQt5CwfhV1D-jC1Nv-DXUu5pLXLTFFYKbewcULabf9NACrGCBV0
 RS: YU FOX MOVIES  ->  https://iptv-epg.org/images/HIYeRmS3NnLfyGvPicX5CmCOxxJ6Xe5djjZVNeWvWrtc0mevRpl638oR4dmmqlCUcacac_ejFQk_tEtDY2j3NEm0LsLMYvLYsBh_yr3f4WILWCU
 RS: YU HBO 1 HD  ->  https://iptv-epg.org/images/rL6QeZ0GB79bqJRxZzhjQKwr7KNIR_VeED5nO5xgJMrqZHgL1-Z7QrTTkaOL3cCV0BAm1WOQyXCI2kFSpmHJjfCG0VJekCu-ostIhg
 RS: YU HBO 2 HD  ->  https://iptv-epg.org/images/D95Opa-RQQcW78nsDm6VcyzV_LRpDmtlOlQuVvLDDdce7lF_zuAqIglbu_Uk7KxlouPjh4gYZy5tZgxLycLWKxWTX4H4ChDw__lXfMU
