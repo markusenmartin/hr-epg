@@ -323,7 +323,7 @@ HR: RTL HD  ->  https://iptv-epg.org/images/wLW7uXbD5dicQsiGskCFvIRdjkElau6_fPWD
 HR: RTL KOCKICA HD  ->  https://iptv-epg.org/images/jsmsrrGPz05ovdhbQfBrqJmVHT9ZZEDenVkD5XD8ZuBUaBWrHqlFSz2fZ5hrfgypojBmMCJB3z3Q9yEt79kXo5TUqxJcA6sfn7clMF-_IZh-lHgd
 HR: RTL LIVING HD  ->  https://iptv-epg.org/images/vg5Bhsheg3XjfO0i9kiiS9MDrbnjfGIrCrWYOiQWYNX9ZvcT42cQ9RVgI2EIPqkqIz3k0yJ2V2LaMmubKm3F1tX79aPbXe7t5IGQf8uiLe0w3Yg
 HR: RTL PASSION HD  ->  https://iptv-epg.org/images/diF2e1z9OXKioG1I8PYdw6k8gB14_8GoId9XEM76B2javN2N-akRmup-pkK9hPY9gBubTcqJLhCtKh-aZgwM1hjGLEb2w0jT9henQbxNpHdSRkiu
-HR: SB TV HD  ->  https://iptv-epg.org/images/PA45glCV_lj56p_vthJxb7fJj-Npxi8thx3rohrgwjrtonFgf91ExNiUgSqhFGc45SSyCsTwUa6TkkG1dv79ydg3Xqlnnr4Yxp6xOqhr
+HR: SB TV HD  ->  https://ssc.a1.hr/ITV/pictures/logos/sbtv.png
 HR: SCIFI FHD  ->  https://ssc.a1.hr/ITV/pictures/logos/SCIFI_Poland_Logo_HORIZONTAL_BW.png
 HR: SLAVONSKA TV HD  ->  https://iptv-epg.org/images/gmeCc7JrSNRyudJx7VcUGPjAn-Zm8OpHQOmG8tZXhaEwdwsCSpnDCxiUHD9pwa_J3K6sNbee4KiC_fh7Yedr5qq9EKpH0RaVKl36BsZDXbfAjH6P_Q
 HR: SPORT KLUB 1 FHD  ->  https://iptv-epg.org/images/PjIGNuRQ6fad5NJSZPTHoMyYh6_lanLyI_5UbFx1njRoKfIPbLwuVprmM4QHUgYWaiKLWmaNzeRxKwjaG_7p0AEYYT3Ie0-XrjFhXY5-_SW3xQ-Q
@@ -346,7 +346,7 @@ HR: TV BANOVINA HD  ->  https://images.open-epg.com/10132750.png
 HR: TV DALMACIJA HD  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
 HR: TV DUBROVNIK  ->  -
 HR: TV TREND KARLOVAC  ->  -
-HR: TV ZAPAD HD  ->  https://iptv-epg.org/images/FwAsMkUZ4hP-tQX9AfKS6X5dyo6sPac1aH5KDpH1pAVOawgFFlJH4Ah-E9Zx0hri4H2nIPyoraaulpaf2mkZvDpiawvUNH45cSyR0c8QUbfJ
+HR: TV ZAPAD HD  ->  https://ssc.a1.hr/ITV/pictures/logos/TV%20Zapad.png
 HR: UFC FIGHT PASS  ->  -
 HR: VIASAT EXPLORE  ->  https://iptv-epg.org/images/UBVfY9ZAavfswIr2tPtkKw_YNBsilgDU4FBmctjNnt1_BB6Tc3MSCfxnmqyfEVbCxXRlsYGfYaMbOkUe0LSvXHr1YsPPXNZ2Vy2Sh1GO4PKNJ9dgZdUC
 HR: VIASAT HISTORY  ->  https://iptv-epg.org/images/VnCLLyRsoUaIWAMbtohNygPnG0aXBJMWHWv4t_UrhTrkR1PNZDV2PioHHG4dvjOLcxIzzPfKVc5Qm8dop3ShAOemBZN1fybfrlMSnsckbpacI8U660ED
@@ -358,7 +358,7 @@ HR: YU FOX LIFE  ->  https://iptv-epg.org/images/3gz8RVRyTSNyDzaz_GJYp7VXSFocyQt
 HR: YU HBO 2 HD  ->  https://iptv-epg.org/images/dNg6r1p8PFC6p73y9sd5tAd2qhjoBSrcMkjfZbF3M1dvz_EnJKi7nGG5CqByqqop4T3CcLbq3zCz7AYc-Ap4o9I0GbeNna25j1QHBXKh
 HR: YU MINI TV  ->  https://iptv-epg.org/images/gyb8sfTMrMQBE6tjYvrF4aofL-lemUsYAP8_VuoVODyaJOUU3nF1dZT7R020nEftlp2ge_AUh8v-DKqlPYnSrYTq36KtS8OjPol4J3A8xyw
 HR: Z1 HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Z1.png
-HR: ZDRAVA TV  ->  https://iptv-epg.org/images/RgmQWvLjFxuMi5AJxVR9KjgPra3R_WaOoXCG3gORHYlaEL2uU238l6ReeFmmeRpHQhFGQXitxe84ZtR1JvPxVHSO-arKM77FG8vMNVYmNiP91g
+HR: ZDRAVA TV  ->  https://images.open-epg.com/7342091.png
 MN: ADRIA TV  ->  https://images.open-epg.com/10115512.png
 MN: ETV  ->  https://images.open-epg.com/nologo.png
 MN: GRADSKA TV  ->  https://images.open-epg.com/10115271.png
@@ -423,7 +423,7 @@ RS: BALKAN TV  ->  https://iptv-epg.org/images/1E7MRJJDoolXTqkQWd-ceoASO4GT1Y0Xl
 RS: BBC EARTH HD  ->  https://iptv-epg.org/images/93map2RryjlnC0O-SqmwCaXf_uqRSxNY9WHSCXJ9yE5ZLsJ1fHFukc90Vq87A_Ab44FSZ0FC8JWwn-IqU5rbHVqviPav1wAxsy8HHwrMCNOP
 RS: BLIC TV  ->  https://iptv-epg.org/images/LEI3F-T94MbcrkqW5COaKuv-KzgH-rxWRxAyhjdqPPgbXDT_3bb0kWxlsDneFbLpkjol94V3URszgVB1NN282WcGEdVtxEVII-eyKOd8dg
 RS: CARTOON NETWORK  ->  https://iptv-epg.org/images/_0CehUofSwXhV_UGLNKaVJMT1piOdQFSE9Q9-uDG4X28i0F3fD8J_EIo7BOWQ9rm8ho-StNTPzyz1gkQd2s7mco6nw1zXtNHy4UZ1aUSI8_NBYpVJGaV
-RS: CBS REALITY  ->  https://iptv-epg.org/images/r42nO02Im9pGX_62wBRiY3iW9tyQEkmWJ0QMCEbvr9e1wFCvGO2IJbaC6mhVDpK4pS2xLvn-4dQK7bW402pu4UumG2CMwGClp8O0ApF66C7VMQLIfS6Gn7YFG3inodruVVKEHnP-OBKU8zoj5ZHM_s-6VEI5KTIWcScg
+RS: CBS REALITY  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/cbs-reality-rs.png
 RS: CINEMANIA  ->  https://iptv-epg.org/images/P-s8RUDYIEwunTGTgC3mJyJo-M-Pp9SH76c1HDEfAfm_TOPNMnNPGo9KHItFsHM2nrDCRBFKudEqOzOb1HCO9oWh2T3poOeostXf6wuct3YIBA
 RS: CINEMAX 2 HD  ->  https://iptv-epg.org/images/wFRrEezACRbDZmZKDd96FAbAo3odkj9vcmEeWXFf-g_C8QWMFQx3PrvHiyPB2ObAuqsEDj2uuZSw0i0RbbqrJyMJmyzk15Oddvy8xfD_bjQ7
 RS: CINEMAX HD  ->  https://iptv-epg.org/images/QFB1XgTkSVNdlc0mKx_7Y6zl1ua3j7cXveeg7n8TFI7iDmh-sPyggIG5ywgPH97Egzi6eTv_gyjruQEEwynu_z7MXNyZQI7PROMJpJ2Xnbs
@@ -449,7 +449,7 @@ RS: DIZI TV HD  ->  https://mediasb2c.mts.rs/medias/dizi-logo-300x169.png?contex
 RS: DOCU BOX  ->  https://ssc.a1.hr/ITV/pictures/logos/Docu%20Box.png
 RS: DOCUBOX  ->  https://ssc.a1.hr/ITV/pictures/logos/Docu%20Box.png
 RS: DOX TV  ->  https://iptv-epg.org/images/GRl8QgVL5Qtll-wOPKFTm9iO0UhFE-y7lFm3uES4pmKYNFlsRlgrvQXi0Y_uJJ_6-E6fHIJNPxAzRe7yhHnS_CZL_ucuKYlX3qTfr7lB
-RS: DUCK TV HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Duck%20TV.png
+RS: DUCK TV HD  ->  https://images.open-epg.com/8698557.png
 RS: DUGA TV  ->  -
 RS: DUNAV TV  ->  https://mediasb2c.mts.rs/medias/a8ed59a98588c12059a9aa3fd6fc1b5b.png?context=bWFzdGVyfGNoYW5uZWxzfDc5MDJ8aW1hZ2UvcG5nfGFHRmtMMmc0TkM4NE56azJNVGcwT0RBMU5EQTJMMkU0WldRMU9XRTVPRFU0T0dNeE1qQTFPV0U1WVdFelptUTJabU14WWpWaUxuQnVad3xjMjFkNDI0NGJlYTdkZjNiN2ViYzk0NDE3Nzc2YTVhOThlMjcwZjI3M2E0ZmE2ZTJiNjQ5YTNmN2UzZjQ4OTk5
 RS: E  ->  https://iptv-epg.org/images/0Q9ex4nopsUlIQ-ZJtfxt4bSIcXtAtvRe9iugYTMoIZ45zDLRmUbEcyTpAu9B1EMEz8JOQh0wYLtWNZkfl-z9rBPzgDAu0Lz8njiLvsSAP9a_wgkBibp
