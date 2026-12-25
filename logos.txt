@@ -786,17 +786,17 @@ BH: RTRS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/gII5MAD1jnN1fg_8N6
 BH: RTRS PLUS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/5doBEfSrFWlGnlzFi1e3R7kE_R4uKnfFxfL8nN7RHIG_RaLd768ura1aP7kVN8v3M9tEyWW25xnP3JNBEmLfcF5dcFD1TA-uHEZjGnyg1FSp
 BH: ATV ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 BH: HERCEG TV ⱽᴵᴾ ᴿᴬᵂ  ->  -
-BH: O MUSIC ⱽᴵᴾ ᴿᴬᵂ  ->  -
+BH: O MUSIC ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/omusic.png
 BH: PROTV ⱽᴵᴾ ᴿᴬᵂ  ->  -
 BH: NTV ARENA ⱽᴵᴾ ᴿᴬᵂ  ->  -
-BH: RTV USK ⱽᴵᴾ ᴿᴬᵂ  ->  -
+BH: RTV USK ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/rtvusk.png
 BH: K3 ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 BH: NOVA BH ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/WbgemRqJEcXWrfoNL45va2ZOAWwvRmxvj9DiyevKb7gkqb4wHzFfu4_07WY9f0u2iGvA8p06g-6hYNM8gOzeoUGSRaT9EHx4C7OlZfTU5g
 BH: N1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/jLBPVTvAGRppojI02Ehre9NKF-fFyI2Jv4w2dd0IPlfUUm_L6mERUCaAN_95TA1qyQz0o63vFLJWKrCeSACUAmUozsdCl18vN7Fk
-BH: TV SA ⱽᴵᴾ ᴿᴬᵂ  ->  -
+BH: TV SA ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/tvsa.png
 BH: O KANAL ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/k5rhB4PRtitXXWN-ZYdp62n2I5dpdATpEwvxeOsWfYiIAXGqzME1gS-pSuJVSrzVBUzFwc5cTcy5rG4el4Mm_iH0Mhfb_1HbWDGmaKJY-Q
 BH: OBN ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/PjVfwpva50MkvGZUq1Zdzv-eDlfxLSlDg7S84H9-ueb0W92Q19LEsv9oCQwXiZHQyGlNJZaz4DFXkd2U50U57dWMMoDMd0N4l48FaQ
-BH: RTV BPK ⱽᴵᴾ ᴿᴬᵂ  ->  -
+BH: RTV BPK ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/rtvbpk.png
 BH: BN TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/71uCqBxkKqmyk5G2mTnTWSwM8cUiSHZh_x2E-bvpa05PONXRag8DdJCklvOMcc9fdXPoDs5PMF6-yTTq0zW1o2nZOJaCR4fKLJyq
 BH: BN2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/18924491.png
 BH: HIT TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/C3ujfmo3Yjo_gUExwMpQCa-sfKEM6O0CmpqM7FhxzVgyzHpBavS0l5RN0yAGvjw99bx2iyDkYFK3KBXOJF48Mac91w8yye2RXnLW13ofHw
@@ -820,7 +820,7 @@ BH: VIKOM TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 BA: Tv 1  ->  https://images.open-epg.com/nologo.png
 BH: IZVORNA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/YIg6Zn14ky9ssHDIj2flz4cTFLXOKtHck4NNxw9HGiNSJSk_0vDvi-k7G9QVBRiOBnMPjVSqmPDH1N5LxvTZ9fZtQjRt9G3XbMiTrh8ZeLA3uw
 BA: Sevdah  ->  https://images-web.ug-be.cdn.united.cloud/2020/05/28/13/01/26/sevdahtv_logo_16_9_light_300x168_49a61a02_a013_4add_b70c_c937b7e04b52.png
-BH: TB1 ⱽᴵᴾ ᴿᴬᵂ  ->  -
+BH: TB1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/tb1.png
 BA: Tatabrada 4K  ->  -
 BH: HEMA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 BA: Televizija 5 HD  ->  https://images-web.ug-be.cdn.united.cloud/2021/06/29/13/03/51/xl_light_480x270.png
@@ -853,7 +853,7 @@ BH: HAYAT STIL I ZIVOT ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/6246
 BH: HAYAT LOVE BOX ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/6245.png
 BH: HAYAT FOLK ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/PUpJu4H6Rw1LO8JJ-3FSww0oV7bdqeVpOpYGtOjGR_fqjDLT_vKxpeysmTheVIsBbiDQz1B5BvRHGILydpUJS0j9MvFjhqMjug4Nrdi8P2fpVcqhxA
 BH: HAYAT MUSIC ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/zxCWI6WzDO47hflVrQyS8ODEe_LpdDW758uvHEjm0r94q1XowoLxPj7HbXGIrSNRsglCuorqiBY-tt2o7CEHWgFDjjrVYjoQSsF9mcOHwxYLScOrn-M
-BA: Al Jezzera Balkans  ->  -
+BA: Al Jezzera Balkans  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/aljazeerabalkans.png
 BH: BN MUSIC ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/iaipTWnXQMK7pvNyby0lQX8loI3NTeu_Ec9e75-VUeU6hREtjWeYxwdB1w2z4hNpuAZMZ8J2NH2J5YRO9yybqus1DOqpZJ_osZRp-e3SW-M
 DK: DK4 ᴴᴰ  ->  https://iptv-epg.org/images/6dTbr0tHDbh9exiMY3Iqfz-ZBJ5zz1razG9WVXvyrSfeHhkumt_gH6vwNqqK9WskzN7LYWoRxJ62rPUJjHfXAgt2gsm6D-kEp5E_Ejw
 DK: CANAL 9 ᴴᴰ  ->  https://iptv-epg.org/images/AXSn6EITlb7Oh0o58RadJvvxLYtPecZGoZq6AIlzTQkdiKjMe0iHxgo_Dlun6t3JDAVTRRPu7RD5WcpnK-Td-ucgTRnDQ68_m5XktysNTfo
@@ -884,8 +884,8 @@ DK: TV3 Puls ᴿᴬᵂ  ->  https://iptv-epg.org/images/R8RATVhZPb-wClwUJ8vWOCwU
 DK: TV3+ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rZrphGRI27AX-NG1idtmHLVzfftBvBmLE3uHTGsJz0pf92X7vLWs9dI3H4NmCsZgTBaZsFAwhWYYquqrOAB10zuvO7Xszx80AyEA9AnkwM8
 GOLD: TV3+ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rZrphGRI27AX-NG1idtmHLVzfftBvBmLE3uHTGsJz0pf92X7vLWs9dI3H4NmCsZgTBaZsFAwhWYYquqrOAB10zuvO7Xszx80AyEA9AnkwM8
 GOLD: DR TV A ᴿᴬᵂ  ->  -
-GOLD: DR1 SYN ᴿᴬᵂ  ->  -
-GOLD: DR2 SYN ᴿᴬᵂ  ->  -
+GOLD: DR1 SYN ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/dr1syn.png
+GOLD: DR2 SYN ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/dr2syn.png
 GOLD: KANAL MIDTVEST ᴿᴬᵂ  ->  -
 GOLD: KANAL NORD ᴿᴬᵂ  ->  -
 GOLD: KANAL SYD ᴿᴬᵂ  ->  -
@@ -930,7 +930,7 @@ GOLD: AKVARIUM ᴿᴬᵂ  ->  -
 DK: DISCOVERY SCIENCE ⱽᴵᴾ  ->  https://iptv-epg.org/images/6XkmI3GmWwUaG2VFJdMvKhvjwEsMDKqV5q2p5eZBu4wA3n5QwDqvnboFvPOWe2P8DX0ag0PGJxBcDkobdyJincH4sFmFgNyrOXrPxaF3sWlodiczTF3Xzedm
 DK: Nick Jr. ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/YI4kcPK0uuWmBhDMTc544hLGizI2sb96V2IanHtXhkCi8CKv65Mh481gGA4mv-B_UOfq61mp0Ozb94nrUGScupg1mq_uB_pcPPBqnHKgsnc
 DK: Nickelodeon ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/fp8CibSJ4aOrH6wxXfs6FUaL_c8XdCcj2OfQly8FqpxYRJGb9i9D3Wcc8Nmx7_H3vohySot0wK5-yTSvIhTPP-KAB8wNjYHnY_mBXpUU1GJivVxh_w
-DK: DISNEY JUNOIR SD ⱽᴵᴾ  ->  -
+DK: DISNEY JUNOIR SD ⱽᴵᴾ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/disneyjunior.png
 DK: Cartoon Network ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1iyTvcBN_VWj_14h455T8hSTdKSis9pn8W2dNzOMHJMnOeLs7bMDLRhGFsJKsiEz2kENNY-YxmZGY5vAsOlAbV6IfjyMIxDXXdtC_Z2ORVdElTWNdZ-58A
 DK: FOLKETINGSKANALEN ᴿᴬᵂ ⱽᴵᴾ  ->  https://iptv-epg.org/images/p26JxJv--THRuqbqbQONJpSzpoDt9dRO_GSO_djzxDoONTzyhT5byaMoVdifppWMNMqkgGekvzm_V6v-0K5v9XdyzRCViBP14XkQYv4KKoXgAMQ8jw
 DK: Nicktoons ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/oYjNzFcIyYUsCj_ymVKKvPLBCin1P1lJrUgCKzx1X-aR7NTq5gUmb2syTUR2q-OaS_uic-cSQvMllEBx8hlw-VfSHA_nM2PU6rXNwFxvlnKhue4
@@ -939,7 +939,7 @@ DK: MTV ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/eKiJnxmIJdNqg
 DK: HISTORY 2 ⱽᴵᴾ  ->  https://iptv-epg.org/images/UrOd7Oj32rOrxXRnojBiEhDbdqa_Vc9FaUFKA48okVwqRFlQMB2CnXXw4IXD9rKvDSUUhCvZO-_NwyrX3KJL2yV6-MneSB81QM3Hi7vuf7GA7w
 DK: MTV 00s ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-europe/mtv-00s-eu.png
 DK: MTV 80s ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://s.c.dk/tvlab/tvicons/prdmtv-80s_1666599945_logo_large.png
-GOLD: FREEДОМ ᴿᴬᵂ  ->  -
+GOLD: FREEДОМ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/FREE%D0%94%D0%9E%D0%9C.png
 DK: MOTORVISION TV ⱽᴵᴾ  ->  https://iptv-epg.org/images/Sds3L-U2V_rSjDoczIPdkN-n0EvVZkPDWFOC7_Q8Bp6Ge2NF9MzYhU-3ce8oNTvpg3Mv-fFWSLEJl_QYlE-0EnFlhNNrk9X2Ui04SqAZt64rrXaFJ7b_
 DK: BBC NORDIC ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/URnvhwYdJXCG8Am585jINaQ2I-h38LNOuaawDJP47PEdQDmxJI4VCx1Zkc6O11NY3-j2ITANLb7PBU-gRc8DivVGf831oMDqlfDkFePIa2jpRyo
 DK: Al Jazeera ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/gCFuwHJ4eoBoaJ5HwaNmnvlMADdilYL23HqoataToHHQ_pnMKmXnrHBWdBVZOK6NHLjRR_VufDp8S8GRAYvAdZj5MstHy-y30NS6T4Wsn44
@@ -956,7 +956,7 @@ DK: TLC ᴴᴰ  ->  https://iptv-epg.org/images/Ubbcd8GEd1ia7cg0EdaXuZ7vQz1-jfwY
 DK: BBC World News ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/dbZIIwCX-vA5Sd82cBjbgjqwY6XCI8h3cy19naJYD6FxKuIK_BFzp7kcABSSNjcg25VQ8uTvqFa3EV4hEYVPWSSOA9pjSxVT3sFYI9ABnLFem_0BAco
 DK: DISNEY CHANNEL ᴿᴬᵂ  ->  https://iptv-epg.org/images/HfUJ2o0ZtIGnh8TsEDD6uVm6TqWAxK60HkvgLBH3PUQKdZXLNNoz23wPq3wOTrbiwrpc44CEAoK3LUT8GSQir-dzcEgO_ul8moLeo0owDl6jg7iIXq0q
 RS: Travel Channel  ->  https://iptv-epg.org/images/MD8tdNhSq-0PS4j3lM3mu2KoGTw8pP_SR_jx7vzOE_jvaQzOa163WSDPGBFMCAnC-yimBiiZcNorSnCvRPRQNMDQr2BDGqwLwhjMpbNHPJtEJOEYsE4
-RS: Planet Earth HD  ->  -
+RS: Planet Earth HD  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/planetearth.png
 HR: VIASAT EXPLORE ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/UBVfY9ZAavfswIr2tPtkKw_YNBsilgDU4FBmctjNnt1_BB6Tc3MSCfxnmqyfEVbCxXRlsYGfYaMbOkUe0LSvXHr1YsPPXNZ2Vy2Sh1GO4PKNJ9dgZdUC
 HR: VIASAT HISTORY ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/VnCLLyRsoUaIWAMbtohNygPnG0aXBJMWHWv4t_UrhTrkR1PNZDV2PioHHG4dvjOLcxIzzPfKVc5Qm8dop3ShAOemBZN1fybfrlMSnsckbpacI8U660ED
 HR: VIASAT NATURE ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/VzYMhHIMjdSVv0BTY7xtbRtmAgNJzuQM4GZLKambudORjc_Pfkdtop2hHnL29HK_guJttqNxEOHqe8F8CreQF5wCtsbMfsITIpm7Fs-GtlaNSxCBI18
@@ -972,10 +972,10 @@ SR: HISTORY ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/jwu3PUxhb57pCR8
 SR: DOX ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/GRl8QgVL5Qtll-wOPKFTm9iO0UhFE-y7lFm3uES4pmKYNFlsRlgrvQXi0Y_uJJ_6-E6fHIJNPxAzRe7yhHnS_CZL_ucuKYlX3qTfr7lB
 HR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/uQ1EglJxiM-3ftSYj1rCH17CWGT9ySuMdpXBR-AAvwq2mRpal2bSXNNHrCH6S-zu8gfMEZ1qwzji8TKLO_1vq2OyBnmR8qDJYK4ARg-vcl93Aw
 SR: HISTORY 2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/zZ2G0q9uXlm_2scPj3nIDSUltnaSE6LfZA3-qry3iGZODJqHfNuFMaL2WifRhnrkO5l58CuhkePeTjnYNvzzSpYl0yH6VGrMS1MVKHExjCUU
-RS: DISCOVERY_DTX  ->  -
+RS: DISCOVERY_DTX  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/dtx.png
 RS: Discovery Xtra  ->  -
-RS: Discovery World  ->  -
-RS: Discovery Showcase HD  ->  -
+RS: Discovery World  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/discoveryworld.png
+RS: Discovery Showcase HD  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/discovery-showcase-hd.png
 SR: TRAVEL XP ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/PzU0NhIm0QfKi7BdOsQLLZm1VCt7rVRbiQyHRBbcdTIxuBZs7WvFjCE5Uy1Lz7hGaf3B_QyRuhBVyqmhiwuhabe1C1Foc2kA53KYsmRF7eQ
 RS: Discovery Sc  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/discovery-science-rs.png
 SR: NATIONAL GEOGRAPHIC WILD ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/Oqo6PCm_xYwMpcL4RYkLSsm_WDqhLW9cslCSoRtYhQNI7TS9xsaG7HauXhiTsDgH_d5ScV35CQVLCabMjBUIgIQ4CKmupKdM4pLj0ZSZ7n6N3-KV24PeL3wrc9qjUy4
@@ -1132,15 +1132,15 @@ DE: MS GOLF 1 ᴿᴬᵂ  ->  https://iptv-epg.org/images/kOaV-I-nO9dVVaOGeBEDXry
 DE: MS GOLF 2 ᴿᴬᵂ  ->  https://iptv-epg.org/images/ML05jydHsGy8NyBs15VaA3cEAlXcxxq7gnYCbg-gKwoHaXi5c4MWVPoHf7wzNZKHCtStg28D-KpwRoL6-EZ8y253MNv9VA_tv57cHmQ04A9g
 DE: EUROSPORT 1 HD  ->  https://iptv-epg.org/images/vrhQZVskwdHSRcBgUF-pfFWCG6rWgOJbLTqU9whKKuC2u1j9rBMCWMbWyzE_pXXoaAbbwC8VgG_0146rJVj2M567o0xis0Ec0866Ghalyuu4in8T
 DE: EUROSPORT 2 HD  ->  https://iptv-epg.org/images/cYzazcLt7tWiv7XTZpmSfAL7npfsdwsYD4YikRdN4a5cmvIFvRy6Q50emEyIy1uWE_c6NcWaAR6yQOSPWoAoRxN-e-GICrv9Uwq8B3kK7y6RCz9B
-DE: EUROSPORT360 HD 1  ->  -
-DE: EUROSPORT360 HD 2  ->  -
-DE: EUROSPORT360 HD 3  ->  -
-DE: EUROSPORT360 HD 4  ->  -
-DE: EUROSPORT360 HD 5  ->  -
-DE: EUROSPORT360 HD 6  ->  -
-DE: EUROSPORT360 HD 7  ->  -
-DE: EUROSPORT360 HD 8  ->  -
-DE: EUROSPORT360 HD 9  ->  -
+DE: EUROSPORT360 HD 1  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-1.png
+DE: EUROSPORT360 HD 2  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-2.png
+DE: EUROSPORT360 HD 3  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-3.png
+DE: EUROSPORT360 HD 4  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-4.png
+DE: EUROSPORT360 HD 5  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-5.png
+DE: EUROSPORT360 HD 6  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-6.png
+DE: EUROSPORT360 HD 7  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-7.png
+DE: EUROSPORT360 HD 8  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-8.png
+DE: EUROSPORT360 HD 9  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/eurosport360-hd-9.png
 DE: AUTO MOTOR SPORT CHANNEL HD  ->  https://iptv-epg.org/images/f882JhN5X6s9HkFs3iIABYeQWUeZRmEyDyoZ3Ez5hZY6RiGrkOuxQQijo2L5NGQinhKVpPAYH2T31alEVal-C83hYsNOmq6jL8Tc-EQPV5R7W4CefKpT5Xg
 DE: EDGE SPORT HD  ->  https://iptv-epg.org/images/hPOPdQUIzRt3iXeYYgxu-y8mEx0bwpCidw8lCwnqZQyk_D6-0AqGBMff7eznKQSn9-t2-ucQZd9mafEY6czPDJC7-iHATWJMEh2f8uybK2ZXQEM
 DE: ESPO.ts1 HD  ->  https://iptv-epg.org/images/rbFMXZODdp43h75pdylV3WkTx-wR46eQCWeIFGdvvtkKt0E37FWtEfzYXdzlyPhl8by4zPdYd463scOm36y5ec0Tfrj0u3jr1cFAK71FHkcLZg
@@ -1171,7 +1171,7 @@ DE: SKY SPORT 8 HD (SAT)  ->  https://iptv-epg.org/images/Go4zJHzte9DK7FsWMHqQkq
 DE: SKY SPORT 9 HD (SAT)  ->  https://iptv-epg.org/images/8aW0x0GLdNk9lk5Vi6hWON_kWxC7B9iotuy2Tsp71kgI6WztwFxU_WLKA_lUeWG0pAmmHzfX3fQF78Iot42bHbQtg_tkYNRZRzac6qo-bPC1_Tc
 DE: SKY SPORT 10 HD (SAT)  ->  https://iptv-epg.org/images/QKSRT_logd75qpg8atDtNLMCubdbPtLLYZU1PtlnePjxi6zsk0PtqiKlCRSqOg6MjNAqKH1QOiV8fGMyQQ-EA78sSTft3aIhdKQLSsdtFwPnX9T_
 RS: RTV AS  ->  https://iptv-epg.org/images/Ew4fxgULyIeNeZvXOGbs0tpu1HX_iKU7g8AFdGZD6SbwMTmXTfDzlxtRhN1AuUT1hKDcwkLXqeWu01WB8Gk9
-RS: Woman  ->  -
+RS: Woman  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/woman.png
 RS: Viasat Nature  ->  https://iptv-epg.org/images/rHuIho6S3tVq2bngEqYNxkggOwNwUaW74_7odmhihyy5TTGAs_PPz2qcRcfXDH4nITfc3Z7TmVN7MQIo_ABdGqGSyhE8y0XSzRISoCp-IFrdR-JIsQ
 RS: Viasat History  ->  https://iptv-epg.org/images/6AOzmNogBV2SpDonLXCKeNvrUFrkLok4SLm5WKFNKAFn6NFScGaeOivtbvjE1zO10-F3qkhL14-QJBwP8tTlyeGrEI1Ka5tAsAr5wzwf_8dTMHZejtY
 RS: Viasat Explore  ->  https://iptv-epg.org/images/AuSp77PiSogldaO4rWZAbOneyOdDKHED9BoEq054Qn4_JqgfhsI24VdUoyIFAtsIhlZN7AJtCqqVf6VnTYaenX9WwhKOdB9GaqjBVX5kPUIEsvWpkrE
@@ -1232,7 +1232,7 @@ SR: TOXIC TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/0sOMB_hP5e8qsW
 SR: TOXIC FOLK ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/d83e72f1c2b5392e5b73448bd2fe73a0.jpg?context=bWFzdGVyfGNoYW5uZWxzfDE0MDY4fGltYWdlL2pwZWd8YURGa0wyZzJaUzh4TURrMk1qQXlNelkwTlRJeE5DOWtPRE5sTnpKbU1XTXlZalV6T1RKbE5XSTNNelEwT0dKa01tWmxOek5oTUM1cWNHY3w5NDBjMjkxNzMzZDgxNmFiMTVjMDJhMzc0ZGU4ODhjY2NjMzViNTU4M2IyNDkwMGQ4OWFkZTFkMjcwMjEzNGVj
 SR: GRAND 1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1y3F3hA5g6Fga5yZ9YFVwdk90M0y1m7xQYSkL8y3JAWlQSagO25wlOfHh4euHEjiPWIf9e39eIsfR47jAbUEdiBX5qFUo75gkZo-6G35
 SR: KCN 1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/oe0tz0xn-VjWVeOZ6PnlsoJdCPo11Md06YZ2gt_k6UoXuPv9a8PAZdHf4EUQV4MrucWBxGf9hFSJ4en0ncIl9s_nPDN3X9FmCoMdf-OHggnw
-SR: KCN 2 ⱽᴵᴾ ᴿᴬᵂ  ->  -
+SR: KCN 2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/kcn2.png
 SR: KCN 3 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sxJNp-RkdswcSlUmDvhxk3Zj6ZDO7labNZhM5W4bY9IKLvm_eO00C752Vxu5Jm5nFZolzxlxAg7BHD6upPz9ZOYLbp55x087MT0
 SR: FILMBOX ARTHOUSE ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/6221.png
 SR: FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/pmdlQjYaRVg7tEhHd2W0ePMZ-f1YOM35fcL9wcFifcvVjKQTiOz4OY3C7idsUVilb90Fz80LLHctLPFsDluoVGXCTUYXyxsgSA91RT02HG_dYdL6xw
@@ -1289,7 +1289,7 @@ SR: LFCTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/679c04345b8b4
 SR: ZVEZDA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/zvezda-tv-300x169.png?context=bWFzdGVyfGNoYW5uZWxzfDc0NTJ8aW1hZ2UvcG5nfGFEQTVMMmc1Wmk4Mk5qQXhNek0xTWpZMU5qa3lOaTk2ZG1WNlpHRXRkSFpmTXpBd2VERTJPUzV3Ym1jfDU2YzgzOTk1ZDExNTdkN2E3N2MxZWIxN2QxZTdkNWI3N2RiYjM5MDVlZmM3OTAwYzNiMDI3YmY2MDU2MmNlZGY
 RS: Mtv Hits  ->  https://images-web.ug-be.cdn.united.cloud/2024/04/03/15/07/13/s_eon_light.png
 SR: TV PARTIZAN ⱽᴵᴾ ᴿᴬᵂ  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/tv-partizan-rs.png
-RS: Mtv Dance  ->  -
+RS: Mtv Dance  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/mtv-dance.png
 SR: EUROSPORT 1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/4BMj05A_Ay0Yf4XM_zFD3QlZ2gBCLjMdpcPg0U5_2c6LmDsVa1ObXxJujjzrybnMICa_kOzSt9h51bfNdZGxSwSQ6fWiVjPz3S_x0a2dbx44t84
 RS: Mtv Adria  ->  https://iptv-epg.org/images/0eiAdb3SuN7yOyXGyElrBXBnQ4_9v2R_LDb_-RAbRfFHEZn5mc1HmmVp-_GcwwGExRke6-mYDRXw81BiZLEv_44lZiRQmzP3CN8g0w
 SR: EUROSPORT 2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/px8Vc0wF8k5y32Miqp007O-pCib6kvODhC1gqTt-d2_sjruRjqLMZKcXSvlGDgcN7kE1MYVtWS6L9sLf22vruFodHPbFr5qR43k2UP-1xNfC9gk
@@ -1298,7 +1298,7 @@ SR: PINK LOL ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 SR: PINK HAHA ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/nologo.png
 RS: Life Holiday  ->  -
 SR: PINK KIDS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/CQ8XY8iWqwZ4uiAIUsnL6QHwonjn305b5Izsdx8RUk-stDLgUyfEmHZkBL4AntUQDNrXvFTHc354EQnXjDF6rZiJ_eYiDWfTFzohQ1Gk7Qb2
-RS: Roma TV  ->  -
+RS: Roma TV  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/roma-tv.png
 SR: PINK ACTION ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/r3zES-B4PK_sHGzo5LE7b5QdXAP4Bii0HDQ-tnKT4b2_zii3sy5XT9qX6o9dUNG6Jx7smpXojSOAT9AY1nJ8A5ZxFUb1n4aXp-cSeB8Yj1bCPR4
 RS: Lov i Ribolov  ->  https://iptv-epg.org/images/tepsjAeZbv_snjbNeCrIKnfbU0dnIAIuk9fuT0GVkHiNfNGj_FJKKi9RfyoWCvDorGj7yXlRYoSb3HgGGJu0pm7orjfuOvxaxzy1phU0L9iv2Orm
 SR: PINK HORROR ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/H6w3kh43j7klsNALB8HWItfwAipAAtnWNlEda-YMz56uZpPmSrdzO5QvuqEnO1CaaN8n0KWogCyTFHJpu2AAaMvBdZAl5t2Wf0YzrNAh2qbcCsk
@@ -1339,7 +1339,7 @@ RS: Fight Network  ->  https://mediasb2c.mts.rs/medias/44953350fc40339b7fff2e09d
 SR: PINK WESTERN ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/A4FryIKrDwHB6a11lYoutSSwa3e2FYouhkdpzlTGR9kQ5-C06bpByJzralZD0XFi7MeAMm1y_t-0zx5C9HryHK8kzEugoF769wnfkE1Czk6jJIS-
 RS: Esp 1 HD  ->  -
 SR: PINK WORLD ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/LEtxNWo33WxaG9O2LQMsqgOU5b822MGV_LBfHiDlkhL_incNDYeA9FTZicp5T7Iph8uabpJ_KWePvGx0PSdDzyrxZjAqgq_IFoA87gq7-pmjIA
-RS: Esp 2 HD  ->  -
+RS: Esp 2 HD  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/esp2-serbia.png
 SR: PINK WORLD CINEMA ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rh2knOla6ZBojOtP37KOFtk5L6TDWNSYq8GRJ5lU_bdfoRE2Lkv6pYOzq2gcwzA2QtYUM_xy7jEHsh7_chLUaRTnQvBelq_Oe7mZgbTXNIIE3U_DbJlG_Q
 RS: Enterteiment  ->  -
 SR: PINK ZABAVA ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/-R0eWJ8SzDbjT5zIq18S6_iyvBTxElm9UPS-Ij4rdOV6Qn7TqfxeaKAIMJDSu-88RAQwhWCQHRJghAyihRGtvYg7TqZeSmA14zimI3oEuUWq7i4
@@ -1353,7 +1353,7 @@ RS: Disney Channel  ->  https://iptv-epg.org/images/AYYUQfZDMxEyOIgEcGn3917E9I1q
 SR: MINIMAX ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/Ad1sL1s6fTPuKN80OW86pB_ywxfAMTQiFr8boYxEJjmewNmCCZtG4Pe4nITCvAFc1eHN_XwTdEQQc3Qbx6LxCTwqLqWEfrR5imsiL1HSFgM
 SR: CARTOONITO ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/YHLTEm5zW27K3J-XhAOc3h3wfG-VTtqB2B3bGVsF0RiTiGZclo7M3UQrdvnlF9LOXuoC7Sn4eejmRCldT9qZlzY3JDA14etIFWLNNHiaTC0Z6_s
 RS: Crime & Investigation Network  ->  https://iptv-epg.org/images/12nuYTejxWX3OLHVf_G89i4yMYU0IJ8Z6hHe7SI6Ao-_tKMoGxQq9Y0B7jRnBbgTZzeaF6MCkVzceia_aLBH5PybK6_rWSgScIoVnmeN3mqrRntB6RG59oY2VrWeSA
-RS: Comedy Central  ->  -
+RS: Comedy Central  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/Comedy%20Central.png
 RS: Cinestar TV  ->  https://iptv-epg.org/images/V-ERDlFa9aKIxizuKBlFhgaH26KeSHoUS8BPDS7q_F8lpJQKZjUNSz_WuXJa_Z4yVqcmn7LC6F8TK-AAHYE3yroQyZZKPsC0y5j1R_PrBOprdv6d
 SR: RTS POLETARAC ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/Lcdnqh20FEhtB3ulI0d01h0rmpXXVFhJMnet9QLq1Iftw7nfOMlPp1_ezbBPZBxvqups6DGu1l94NbvgnHGt-at4tgGRYOQBtRsG7nLQ-NTaTfcblQ
 RS: CineStar Premiere 1  ->  https://iptv-epg.org/images/iUTC3x7UWeyaP-bwygR7dIcNAc9UuHrp-atZ0c0ayUAfVOproihHYL7SAwDNO_iBK2Z4yvTqk8ONXwY5WyBiIIMcavF9dzBOPbHH3xyK4kdDd4gT6zslgrFBh10
@@ -1450,7 +1450,7 @@ SE: DW English  ->  https://images.open-epg.com/4336.png
 SE: CGTN ᴿᴬᵂ  ->  https://images.open-epg.com/26333343.png
 SE: CGTN Documentary ᴿᴬᵂ  ->  https://images.open-epg.com/26333341.png
 SE: MTV *MULTI*  ->  https://iptv-epg.org/images/mWDUGyrFXnNvHysbwOYegkN8A-W38rckvlKHrFfUQ7i7M1lo9rqL04r997XVJiJ25z4hTfBB2yVPQCVydvzP9lNQF7qp_0yI12f7sA
-SE: MTV 80s  ->  -
+SE: MTV 80s  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/MTV%2080s.png
 SE: MTV 00S  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-europe/mtv-00s-eu.png
 SE: V History ᴿᴬᵂ *MULTI*  ->  https://iptv-epg.org/images/Sy_LW8aJcX05Xxr9JcsC53PtUOiS-9BiO9QgNP_893QfGNUfA7eRsET0IoQ8xIBmnk-hge3Hxx9xrwMv7wN85ZG4GwGAsYXCpXx6ajyDwQNS6Az_UkU
 SE: V Explore ᴿᴬᵂ *MULTI*  ->  https://iptv-epg.org/images/8zULhFDjersBFV2vKOND8Muv4jiBsOz0KFa1WJwiRrpN4k1jU6n6uMa3UBdyjjIMqY343KJ0zsXT8GXQ5f00cMV7yFRz94LinIB42_SvHj5aUWo27zw
@@ -1506,10 +1506,10 @@ SE: SVT 1 Gavleborg  ->  https://iptv-epg.org/images/vtMjHrA1o20J0tdeML0bUP4ZrXd
 SE: SVT 1 Dalarna  ->  https://iptv-epg.org/images/vtMjHrA1o20J0tdeML0bUP4ZrXd2G6MtGBrv1yfMOEFzmQg3NR1Utv1qi-yI5C4WSk4oOcScrrLJpN7ViLTI53_2gpRMQ06BbzJc8Lg
 SE: BANDIT METAL  ->  -
 SE: HISTORY 2 ᴿᴬᵂ ⱽᴵᴾ  ->  https://iptv-epg.org/images/RJ-SWouANnMnZ6ro99bXjaVJ-O5oRENMD6kjkHGI7Z29-AJnYb4XIeWmdPTl_uLMCegirN30937n_kD81dduknGS6J4uo7oMMBeyM8qnPwY
-SE: BANDIT ROCK  ->  -
+SE: BANDIT ROCK  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/banditrock.png
 SE: HISTORY CHANNEL ᴴᴰ ⱽᴵᴾ  ->  https://iptv-epg.org/images/BgT1QfO6AMrojdSrEbc-0OJOsONc3ZxDPqG2ZkTl6G1KEaKCkFs5kqoBZkyDf7uz0n0ma5ehuuP3meS-UugDFL99BHLn4VMqTaOUwlG2NmRagbDJFdqDsTjcHQ
 SE: COUNTRY CLASSICS  ->  -
-SE: BANDIT CLASSIC ROCK  ->  -
+SE: BANDIT CLASSIC ROCK  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/banditclassicrock.png
 SE: GULDKANALEN  ->  -
 SE: GULDKANALEN 60-tal  ->  -
 SE: GULDKANALEN 70-tal  ->  -
@@ -1522,21 +1522,21 @@ SE: ROCK KLASSIKER  ->  -
 SE: STAR 70  ->  -
 SE: STAR 80  ->  -
 SE: STAR 90s  ->  -
-SE: STAR FM  ->  -
-SE: NRJ  ->  -
-SE: RIX FM  ->  -
+SE: STAR FM  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/starfm.png
+SE: NRJ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/nrj.png
+SE: RIX FM  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/rixfm.png
 SE: MIX MEGAPOL  ->  -
 SE: LUGNA FAVORITER  ->  -
 SE: TRAVEL CHANNEL ᴿᴬᵂ ⱽᴵᴾ  ->  https://iptv-epg.org/images/bQh18wythiuBe83xlGkjOCdKR5kRTVksfv84N9IeNKsbGmOSHPRw7PKJkw4a19Jp6_PobUoabGEBTeTgSoZfgG2tBdySJo0arzNrhgAbTK65jrFHe1M
-SE: POWER CLUB  ->  -
+SE: POWER CLUB  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/powerclub.png
 SE: AL-JAZEERA ⱽᴵᴾ  ->  https://iptv-epg.org/images/t6HiLB1RxVrKQJ9K3_NCz6hJXQH4i_7zXZY5e7m9S0wuOnh629w93D33rE0OCDnVTw5-OH0HtFZY1xYot9xNKP4m3MDI_IcojHSmocSkmKQJ5nQ6XHfwLR0
 SE: POWER MILLENIUM  ->  -
 SE: POWER STREET  ->  -
 SE: ONE HIT WONDERS  ->  -
 SE: ELECTRO LOUNGE  ->  -
-SE: SVENSKA FAVORITER  ->  -
+SE: SVENSKA FAVORITER  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/svenskafavoriter.png
 SE: BANDIT ALTERNATIVE  ->  -
-SE: POWER HIT RADIO  ->  -
+SE: POWER HIT RADIO  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/powerhitradio.png
 SE: RADIO RAINBOW  ->  -
 SE: CURIOSITY STREAM ᴿᴬᵂ ⱽᴵᴾ  ->  https://images.open-epg.com/nologo.png
 SE: SKÄRGÅRDSRADION  ->  -
@@ -1545,5 +1545,5 @@ SE: DISCOVERY SCIENCE ᴿᴬᵂ ⱽᴵᴾ  ->  https://iptv-epg.org/images/Slu0m
 SE: PIRATE ROCK  ->  -
 SE: DISNEY ᴴᴰ ⱽᴵᴾ  ->  https://iptv-epg.org/images/1eKT_gdte708HM8CJMw5lxwuZ2_5tY52TnuzsKSYOQhh2Oo4iCW2zpEWCSOukctPgXceTjJv6QicoafVgfrYG0VNZCYwJUaOquH9e1iRp82Cz7QT6rc
 SE: GAMLA FAVORITER  ->  -
-SE: DI TV ᴴᴰ ⱽᴵᴾ  ->  -
+SE: DI TV ᴴᴰ ⱽᴵᴾ  ->  https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/ditv.png
 SE: BANDIT BALLADS  ->  -
