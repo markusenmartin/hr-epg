@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -30,7 +31,8 @@ SOURCES = {
     "SL": [IPTVEPG.format("si"), OPENEPG.format("slovenia")],
     "DK": [IPTVEPG.format("dk"), EPGSHARE.format("DK"), OPENEPG.format("denmark")],
     "SW": [IPTVEPG.format("se"), EPGSHARE.format("SE"), OPENEPG.format("sweden")],
-    "UK": [IPTVEPG.format("gb"), EPGSHARE.format("UK"), OPENEPG.format("unitedkingdom")],
+    "UK": [IPTVEPG.format("uk"), EPGSHARE.format("UK"), OPENEPG.format("unitedkingdom")],
+    "DE": [IPTVEPG.format("de"), EPGSHARE.format("DE"), OPENEPG.format("germany")],
 }
 # Extra logo folders in github.com/tv-logo/tv-logos (countries/<folder>), per playlist prefix.
 EXYU_LOGOS = ["croatia", "serbia", "slovenia", "international", "world-europe"]
@@ -41,6 +43,7 @@ LOGO_DIRS = {
     "DK": ["nordic", "international", "world-europe"],
     "SW": ["nordic", "international", "world-europe"],
     "UK": ["united-kingdom", "international", "world-europe"],
+    "DE": ["germany", "international", "world-europe"],
 }
 # Countries whose channels may also be found in each other's sources.
 FALLBACK = {cc: ["HR", "RS", "BH", "MN", "SL"] for cc in ["HR", "RS", "BH", "MN", "SL"]}
@@ -66,13 +69,83 @@ ALIASES = {
     "dalmacija": "televizijadalmacija",
 }
 
+# Exact links that name matching gets wrong or cannot find: country -> {raw name: targets}.
+# Targets are raw names in the same country, or "CC:name" in another one; () = no EPG.
+# Unlike ALIASES this is checked first and nothing else is tried afterwards.
+_SVT = ("ost orebro vasternorrland vasterbotten vast varmland smaland skane norrbotten "
+        "jonkoping jamtland gavleborg dalarna").split()
+OVERRIDES = {
+    "HR": {
+        "rtladria": ("rtladria",), "hrtinternational": ("hrthtvint",),
+        "n1bh": ("BH:n1",), "amcbalkan": ("amc", "amchr", "RS:amc"),
+        "sporttv1": ("SL:sporttv1",), "sporttv2": ("SL:sporttv2",), "sporttv3": ("SL:sporttv3",),
+    },
+    "RS": {
+        "rtvas": ("tvas",), "novars": (), "cinema1": (),
+        "slobodnatv": ("slobodnatelevizija",), "turizamplustv": ("turizamtv", "turizamplustv"),
+        "arena1x2": ("arena1x2", "arenasport1x2"), "leskovactv": ("tvleskovac",),
+        "bbcearht": ("bbcearth",), "mtvhits": ("mtvhits",), "kcn2": ("tvkcn2", "kcn2"),
+        "pink2": ("redtv",), "pink3info": ("vesti",),
+        **{f"pinkelita{i}": (f"elitalive{i}",) for i in range(1, 5)},
+    },
+    "BH": {
+        "tv1": ("tv1mreza",), "televizija5": ("tv5",),
+        "hayatfolk": ("hayatfolkbox",), "hayatmusic": ("hayatmusicbox",),
+    },
+    "DK": {
+        "tv2midtvest": ("tvmidtvest", "tv2danmarkmidtvest"), "tv2syd": ("tvsyd", "tv2danmarksyd"),
+        "kanalmidtvest": ("kanalmidtvesttegnsprog",), "kanalsyd": ("kanalsydtegnsprog",),
+        "vexplore": ("viasatexplore",), "vhistory": ("viasathistory",), "vnature": ("viasatnature",),
+        "vfilmseries": ("vseries",), "viaplayfilmseries": ("vseries",),
+        "viaplayfilmaction": ("vfilmaction",), "viaplayfilmhits": ("vfilmhits",),
+        "viaplayfilmpremiume": ("vfilmpremiere",), "vsport": ("vsportultra",),
+        "folketingskanalen": ("folketinget",), "horsecountry": ("horsecountry", "horseandcountry"),
+        "disneyjunoirsd": ("disneyjunior",), "tv4stars": ("SW:tv4stars",), "tv4hits": ("SW:tv4hits",),
+        "cgtndocumentary": ("SW:cgtndocumentary",),
+    },
+    "SW": {
+        "tv3sverige": ("tv3",), "natgeowild": ("nationalgeographicwild",),
+        "vexplore": ("viasatexplore",), "vhistory": ("viasathistory",), "vnature": ("viasatnature",),
+        "tv4football": ("tv4fotboll",), "tv4live5": (),
+        **{f"tv4live{i}": (f"tv4sportlive{i}",) for i in range(1, 5)},
+        "vsportlive1": ("vsportlive1",), "vfotbool": ("vsportfotboll", "vsportfootball"),
+        "vmotor": ("vsportmotor",), "vvinter": ("vsportvinter",), "vgolf": ("vsportgolf",),
+        "vfilmseries": ("vseries",), "bbcworldnew": ("bbcnews",),
+        "aljazeera": ("aljazeeraenglish",), "horsecountry": ("horseandcountrytv", "horseandcountry"),
+        **{f"svt1{x}": ("svt1",) for x in _SVT},       # regional news windows of SVT1
+    },
+    "DE": {
+        "sportdigital": ("sportdigitalfussball",), "fcbayerntv": ("fcbayernmunchen",),
+    },
+}
+
+SKIP_TAGS = {"credits", "icon", "image", "url", "country", "video", "audio", "subtitles", "length", "language",
+             "previously-shown", "orig-language", "keyword", "review"}
 KEEP_PAST = dt.timedelta(days=1)
 KEEP_FUTURE = dt.timedelta(days=8)
 
 
+def fold(s):
+    """Drop superscript quality marks (HD, RAW, VIP, 50fps) and accents."""
+    s = "".join(c for c in s if not unicodedata.decomposition(c).startswith("<super>"))
+    s = s.translate(str.maketrans({"đ": "d", "ø": "o", "æ": "ae", "◉": " ", "ⱽ": " "}))
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
+
+
+def raw(s):
+    """Name for OVERRIDES: only prefix, quality marks, brackets and punctuation dropped."""
+    s = fold((s or "").lower().replace("\\u0026", "&").replace("&amp;", "&")).replace("&", " and ")
+    s = re.sub(r"\*[^*]*\*|\(.*?\)|\[.*?\]", " ", s)
+    s = re.sub(r"^[a-z]{2,4}\s*(:|\||- )\s*", "", s)
+    s = re.sub(r"\.[a-z]{2,3}$", "", s)
+    s = re.sub(r"\b(fhd|uhd|hd|4k|hevc)\b", " ", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
 def norm(s, loose=False):
     """Comparable channel name. loose=True also drops country tags and filler words."""
-    s = (s or "").lower().replace("&amp;", "&")
+    s = fold((s or "").lower().replace("&amp;", "&"))
+    s = re.sub(r"\*[^*]*\*", " ", s)                        # "*MULTI*"
     s = re.sub(r"^[a-z]{2,4}\s*[:\-|]\s*", "", s)          # "HR: ", "HR - ", "DK| "
     s = re.sub(r"\.[a-z]{2,3}$", "", s)                     # ".hr", ".dk", ".uk"
     s = s.replace("htv", "hrt").replace("&", " and ").replace("+", " and ")
@@ -182,6 +255,8 @@ def main():
                 if key not in progs:
                     continue
                 for n in names:
+                    if raw(n):
+                        idx.setdefault(("raw", raw(n)), key)
                     for loose in (False, True):
                         k = norm(n, loose)
                         if k and (loose, k) not in idx:
@@ -189,6 +264,14 @@ def main():
 
     def lookup(c):
         if "|" in c["name"]:            # one-off event channels have no EPG
+            return None
+        over = OVERRIDES.get(c["cc"], {}).get(raw(c["name"]))
+        if over is not None:
+            for t in over:
+                cc, _, name = t.rpartition(":")
+                key = index.get(cc or c["cc"], {}).get(("raw", name))
+                if key:
+                    return key
             return None
         countries = [c["cc"]] + [x for x in FALLBACK.get(c["cc"], []) if x != c["cc"]]
         for loose in (False, True):     # exact names first, then without country tags
@@ -200,7 +283,7 @@ def main():
                         return idx[(loose, cand)]
         k = norm(c["name"])
         if len(k) >= 5:                 # last resort: near-identical name in own country
-            idx = {n: v for (l, n), v in index.get(c["cc"], {}).items() if not l}
+            idx = {n: v for (l, n), v in index.get(c["cc"], {}).items() if l is False}
             close = difflib.get_close_matches(k, list(idx), n=1, cutoff=0.93)
             if close:
                 return idx[close[0]]
@@ -268,9 +351,9 @@ def main():
     for oid, (src, _) in outputs.items():
         if src is None:
             continue
-        for p in progs[src]:
+        for p in progs[src]:                # cast lists and pictures only make the file bigger
             q = ET.SubElement(out, "programme", dict(p.attrib, channel=oid))
-            q.extend(list(p))
+            q.extend([e for e in p if e.tag not in SKIP_TAGS])
 
     buf = io.BytesIO()
     ET.ElementTree(out).write(buf, encoding="utf-8", xml_declaration=True)
