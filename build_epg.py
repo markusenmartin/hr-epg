@@ -119,6 +119,18 @@ OVERRIDES = {
     },
 }
 
+# Channels that get a transparent logo (TiviMate cannot hide logos itself).
+BLANK_URL = "https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png"
+BLANK_LOGOS = {
+    "DK: TV 2 Charlie ᴿᴬᵂ",
+    "DK: TV 2 Fri ᴿᴬᵂ",
+    "DK: TV 2 ECHO ᴴᴰ",
+    "DK: TV 2 News ᴿᴬᵂ",
+    "DK: TV 2 SPORT ᴴᴰ",
+    "DK: TV 2 SPORT X ᴴᴰ",
+    "DK: SPORT LIVE ᴴᴰ",
+    "DK: TV3 ᴿᴬᵂ",
+}
 SKIP_TAGS = {"credits", "icon", "image", "url", "country", "video", "audio", "subtitles", "length", "language",
              "previously-shown", "orig-language", "keyword", "review"}
 KEEP_PAST = dt.timedelta(days=1)
@@ -328,6 +340,7 @@ def main():
         return None
 
     logos = {c["name"]: u for c in channels if (u := logo_for(c))}
+    logos.update({c["name"]: BLANK_URL for c in channels if c["name"] in BLANK_LOGOS})
 
     # id -> (programme source or None, logo or None)
     outputs = {i: (s, None) for i, s in safe_ids.items()}
