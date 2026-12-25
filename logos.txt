@@ -168,12 +168,12 @@ DK: SF KANALEN  ->  https://images.open-epg.com/x1921.png
 DK: SKY SHOWTIME 1 HD  ->  https://iptv-epg.org/images/M78fyRXazc4epYAe-HutIZEJvLaPh9eg0f8E4umNN77Pf-sjDralWWT1i8PYmX0eQCGEaSu8bYl4RciciMX-Lx8a-eGgBiWLUAPnQqg9qURkc-NZ9oc
 DK: TLC HD  ->  https://iptv-epg.org/images/Ubbcd8GEd1ia7cg0EdaXuZ7vQz1-jfwYSEi5hqYzmXZNpOeYsGYHx_JVpyz2WP2J9M0OmCeWM4qf0_srideKUs60U5YwEMkFyNhLXxQ
 DK: TV2  ->  https://iptv-epg.org/images/zzxh_hfxsFST5Opw9_GjJ0-IlFPgQ2q1YcvBoAhDSH8b7p5SunZScNLk-7IfksokaZIP3yUIH5zUZPg8_Rhm0na-aFIqteR9L9a1Cu65
-DK: TV2 BORNHOLM HD  ->  https://iptv-epg.org/images/Qi_iYlCteiApi3Qyztu_fWHmWrR4oaLEJG8liOLz6_1YdJwrQ7McNwgIbKzwmN1MJI-ALSoh6Z_QwqaiEecs0DFZfFw3txZz2iu7DaEYWXvw4vA
+DK: TV2 BORNHOLM HD  ->  https://i.c.dk/tvicons/db318_tv2bor_large.png
 DK: TV2 CHARLIE HD  ->  https://iptv-epg.org/images/AFuYIP0dENSEggKV2FfJfr4oyTOXfOyVCmgzSnNppP39bBKI18_8A9Lf3MLYfeEq1cr6yV7bZJTE1nnLEeqLGJvcLlAQd3KT6ld4gTQMpQsKOOfM
 DK: TV2 ECHO  ->  https://iptv-epg.org/images/e7KuqJl9smjSkKRlbXIq6K_HeRp-H7Kddv5Mt4vNAlcBLba-QdXfNN37qJfjFuO_VoWyI9Hn22X4KUx-TK2cGxIsXTrk54n_H-4QmzKdL58q
 DK: TV2 ECHO HD  ->  https://iptv-epg.org/images/e7KuqJl9smjSkKRlbXIq6K_HeRp-H7Kddv5Mt4vNAlcBLba-QdXfNN37qJfjFuO_VoWyI9Hn22X4KUx-TK2cGxIsXTrk54n_H-4QmzKdL58q
 DK: TV2 FRI HD  ->  https://iptv-epg.org/images/hpMeeTtDK0Swm7xBPBw8pZniCvMJsrGI3QyBwKc8lqXKDjj-Ak3NJ1jl0FWiaa_BdQ7XACmE6VDFWiMQz5XMBUl9cgeXQ2kedMVHQYDOolw
-DK: TV2 FYN HD  ->  https://iptv-epg.org/images/5r1BeX1cyjVMly_ha6yZgn2RhA7qs__sWIW6fDNFjkkgFQjsAgg4DlTb-x-9njj_sQ1UTQ4gI-uVwIw7ISlR8eaB71tnJFjlk_VE-IyU
+DK: TV2 FYN HD  ->  https://s.c.dk/tvlab/tvicons/tv_fyn_1551958126_logo_large.png
 DK: TV2 HD  ->  https://iptv-epg.org/images/zzxh_hfxsFST5Opw9_GjJ0-IlFPgQ2q1YcvBoAhDSH8b7p5SunZScNLk-7IfksokaZIP3yUIH5zUZPg8_Rhm0na-aFIqteR9L9a1Cu65
 DK: TV2 LORRY  ->  https://iptv-epg.org/images/nMHoMXMqgE5X69_OE3ZmNfAtTqAgXA5VOyDSQK5JEfeTHcnFhH4Nx2CtBUWBZ7N1yxesVtUQQV3c1Zn8mw3pI6nk4A03ndGDIcMmnfzU7vjJBg
 DK: TV2 MIDT VEST HD  ->  https://iptv-epg.org/images/1Ac_sAPIBGEST1u5vDqep8x4o6Y_-pac3lOGLjoDLZ7y6AsuaijKF3-3iksLlGBK4N291TOUVOY9KYVmuAwR7sF6-j3LNQ3grjXxK7wcWzZsxJcu
@@ -191,7 +191,7 @@ DK: TV2 ZULU  ->  https://iptv-epg.org/images/6_fWBCteEnbIvV0hiXb7BwIPgboOTVHSMl
 DK: TV3 FHD  ->  https://iptv-epg.org/images/mrI__G13WnXu1b-X7bDUFllwekK1nzuk9YsvX-sk6yTeW3vmSLBPK44bOR42YuJuwDkv7SQ0vMv3iv_Q-7k-NwfCL-hulV_KzXHvSQM
 DK: TV3 HD  ->  https://iptv-epg.org/images/mrI__G13WnXu1b-X7bDUFllwekK1nzuk9YsvX-sk6yTeW3vmSLBPK44bOR42YuJuwDkv7SQ0vMv3iv_Q-7k-NwfCL-hulV_KzXHvSQM
 DK: TV3 MAX HD  ->  https://iptv-epg.org/images/TGhQWCZ2k_Fdh13Ae529ET1Si8w7hgwxBlO3SvvWbvoTOk5TuwLNtKwgL4Z9592ejXMXANs_1khkQeB8sYUclSfc2yK7C_4_x73Zw6j3oAo
-DK: TV3 PLUS HD  ->  https://iptv-epg.org/images/PEGRGaGlYWiE-LWa2YWJ8fH7LDVMkPnphW7LhmaZqO3XfuTjHGUgrYdza4sdCry3ursGW2FKmdzHkvt_PX8LedNJnPh4mEIt44ELywixcco
+DK: TV3 PLUS HD  ->  https://images.open-epg.com/x1906.png
 DK: TV3 PLUS YELLOW  ->  -
 DK: TV3 PULS  ->  https://iptv-epg.org/images/R8RATVhZPb-wClwUJ8vWOCwUjHJEgUU2jvhcIqYiPnnP4hVQ0qCs_uL19Bqc_azmjFo0VwHzZa-a6sbwbHzrDuzNs-V6Gkxod1skKESaE4gl
 DK: TV3 PULS BLUE  ->  -
@@ -703,9 +703,9 @@ SL: SPORT KLUB 2 HD  ->  https://images.open-epg.com/18934429.png
 SL: SPORT KLUB 3  ->  https://images.open-epg.com/18934430.png
 SL: SPORT KLUB GOLF FHD  ->  https://iptv-epg.org/images/HgToR7eizGPhyaUf30FZizRmKYz97e8aZH4yteDJPiklzfjPCmRZ3PlrVFmOJsk9nWWcwxoZyGsNVKlL_HyLvPVW0y2RoM8zdxaTIqRuxJY2fZkkRfV5
 SL: SPORT KLUB HD  ->  https://images.open-epg.com/18934428.png
-SL: SPORT TV 1 HD  ->  https://iptv-epg.org/images/nWUr3ik8R8ImjpskvhIqZxe_0_gd1ARUI-eaBYwbgd1thRjQ9K69xgAcgXn6EXCK6IlazBG7x-ri-77TjAI5CPs0EA
-SL: SPORT TV 2 HD  ->  https://iptv-epg.org/images/WD5AgyEaenoky_sfVZAlEkB6nBeuJ5N0QcXzXEY-ltVakTeMF_RTVIwKMvAzfBhHkqhwYqnZcQ9yZJKGTrDkmZ3R8Q
-SL: SPORT TV 3 HD  ->  https://iptv-epg.org/images/_Nyw5j4TrQpEJeloKmXQe5-nL3gIrHrBUf5KQlgDKzx7o8PHY1y2ZsSE6epFxkj3zzg3ztnd4Cld8s1j7JECJXfN8w
+SL: SPORT TV 1 HD  ->  https://images.open-epg.com/6385.png
+SL: SPORT TV 2 HD  ->  https://images.open-epg.com/18934438.png
+SL: SPORT TV 3 HD  ->  https://images.open-epg.com/18934439.png
 SW: ATG  ->  https://iptv-epg.org/images/1FKVjATerJ8nhaVaAIDnUQIb45gNOkih1KjGBezSU9Cah2_XnhSuDcjREEvnkLZr5oXS7K-awGgvjNgJ1O35GdTXjGL7TGC0foM1hrzxM00
 SW: EXPRESSEN TV HD  ->  -
 SW: GODARE HD  ->  https://iptv-epg.org/images/gNGxmrJTl9LynTPLaqoK84JmqS9q7UBxREG3JNwYGszyLRmO0ituB107BWgG2NNURvWZJNqz_BGm7UWb174bZDOOeY-ItZVM_DfWVp2cgg
@@ -863,8 +863,8 @@ DK: Kanal 5 ᴿᴬᵂ  ->  https://iptv-epg.org/images/hy7s_ZUt99l1AFPoq1dKVz8-t
 DK: SEE ᴴᴰ  ->  https://iptv-epg.org/images/8qvgy6qy3Z2RhyW2yW3oxUKWalMOGV67Fz4DPvWuDz5MRgoNz5_1Y7eBfqEAeSU7fkDMCIYFO4jQr0yi4HsJfiqUf5CNlZDr3SF9Ee4
 DK: DISCOVERY CHANNELS ᴴᴰ  ->  https://iptv-epg.org/images/ZhCYtawA-3hfgMTqDCCvYHS_uqjstMslLjDQiyGVoHKa3iHJt5kIDtV0qM55yJaMr-aW5EtmvSiZ5lXEW3Opvb5CYLSwejLMI1FYFt6eAZDHhjw2zQvx2ZKX
 DK: ID INVESTIGATION DISCOVERY  ->  https://iptv-epg.org/images/vv6phwlvvq4zuy3Hsm1OQiKSzED5QJBOiteVoA2b2nMujzHgD2HizCrs9J0KO5EG_49kRGCCH2Jmm9DSSDTeMWWQvlPpoQsRphwlFYAF_exUniE5dRYx9i9H3gsS6AB2rLY
-DK: TV 2 / Bornholm  ->  https://iptv-epg.org/images/Qi_iYlCteiApi3Qyztu_fWHmWrR4oaLEJG8liOLz6_1YdJwrQ7McNwgIbKzwmN1MJI-ALSoh6Z_QwqaiEecs0DFZfFw3txZz2iu7DaEYWXvw4vA
-DK: TV 2 / Fyn  ->  https://iptv-epg.org/images/5r1BeX1cyjVMly_ha6yZgn2RhA7qs__sWIW6fDNFjkkgFQjsAgg4DlTb-x-9njj_sQ1UTQ4gI-uVwIw7ISlR8eaB71tnJFjlk_VE-IyU
+DK: TV 2 / Bornholm  ->  https://i.c.dk/tvicons/db318_tv2bor_large.png
+DK: TV 2 / Fyn  ->  https://s.c.dk/tvlab/tvicons/tv_fyn_1551958126_logo_large.png
 DK: TV 2 / Midt-Vest  ->  https://iptv-epg.org/images/1Ac_sAPIBGEST1u5vDqep8x4o6Y_-pac3lOGLjoDLZ7y6AsuaijKF3-3iksLlGBK4N291TOUVOY9KYVmuAwR7sF6-j3LNQ3grjXxK7wcWzZsxJcu
 DK: TV 2 / Nord  ->  https://iptv-epg.org/images/ch0z8GaTcyYQDcXoCvxreIUFUsQ7SEWntW9LsgfeULrnQXJMFHBMACRgipii6Xju7tY8vVjWCYactRH2QK1hDeg-WREP0ZsXn5DMlbGuRDmA
 DK: TV 2 / Syd  ->  https://iptv-epg.org/images/Mmq6Ss4b9LqI6YQKjN-6BBharSfMhKvsQTxTA7ni2gujJV7NnneytlCKyllHvoI9NAf1vGms6j71l1VREDNiexOa3kRi0wdT334Azi4mvQ
@@ -910,7 +910,7 @@ GOLD: UPTOWN MUSIC TV ᴿᴬᵂ  ->  -
 DK: DR Ramasjang ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/-2Etri5y3DTEVp03acTdZXwXfIO-dW-gKEZ6JTEhB15NBALiEuZlpgBMfyngnsLXTcWezqBM_y6BEUxEgAW30ltF4x1rW0ZNSEpZNOaGSwbzIPuVfA
 DK: TV3 SPORT ᴴᴰ ⱽᴵᴾ  ->  https://iptv-epg.org/images/6229ChTQnTrfe0XuZ2NcQAabw7LB7W-Iv2O9R7DvbDwN02iXoI7wrzxoaQTxynryP6DcQgrJ7aKezTlMp6-hcJ3tAv3hFWBmTZ2rv-5KDyW3MA
 DK: SkyShowtime 1 ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/M78fyRXazc4epYAe-HutIZEJvLaPh9eg0f8E4umNN77Pf-sjDralWWT1i8PYmX0eQCGEaSu8bYl4RciciMX-Lx8a-eGgBiWLUAPnQqg9qURkc-NZ9oc
-DK: Horse Country  ->  https://iptv-epg.org/images/4Qhob0KHvAjl0U_uWyMLiIPikryS4_wW44ggx47Ola8XXRXaq7Uu2ueeSqPEAyE26cpEQptl2zDTTyAtQT3r7iwf4qfFK9mRY4VATUbJWagSUZCT
+DK: Horse Country  ->  https://iptv-epg.org/images/vIvhEsnp2ZOb3DVj0784frR7YV49viQhHxAMHC2z-gTRboU-6HqcaVTTuINHNXhoBCakt0L7_Ds3z6LRI78oqsbWpiMWdZV_FnBwtWaLnhqhN8eSjUNJX9E
 DK: VIAPLAY SPORT NEWS ⱽᴵᴾ  ->  https://iptv-epg.org/images/DjIGBWSc2pBhrhMdHEVq_CWqr_MV1c7acyVZVsEjywfKgGVPGhFaafCPOOmo-ZQj1M0Zsh2afZKl62bN-E8FaN3HNyFCM3331HLr1xA235y7uLicVZzIqR9x
 DK: SkyShowtime 2 ᵁᴸᵀᴿᴬ ᴿᴬᵂ  ->  https://iptv-epg.org/images/2mHWOYei0xgcyvW9xHreoCRmwMh9b9-DUNjCgw-uVhfYpP_Q9iwqUqvzjDbo374PF00G887TgZMxhmO3IKNLgxH0mBvgbs1hDcAoL-W1fV1jN64k4Ts
 DK: EUROSPORT 1 ᴴᴰ  ->  https://iptv-epg.org/images/v31W6vUAdpc9oyLuLrJOiRDREpjYRyAH6_OOE_Rfxpl8iFtFepw7iL5vxEl64NlqNtOhaGi4LtkbT91A6ZSL2HvfHl0Cz1eutY4yaWP45eFNmRkQ
@@ -1109,11 +1109,11 @@ HR: Euro Sport 1 HD  ->  https://iptv-epg.org/images/wraN2inm-NGQSFhVLFveU2b8h5j
 HR: NICK JR. HRVATSKI ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/4RV-DFBnF-KGlRJQ5pUqQ8aY1YHbbhedu0IndGClYVaiI4Rg4XImH33YgNSrhS1W_VSkUsff6o1ITtW8JxtdPQdj3wHLGisweuvF3w9OlLyJ7cqtHWf-0IQ
 HR: Euro Sport 2 HD  ->  https://iptv-epg.org/images/4NmbATwI0lGoMIj3XteSviY4310rRmORi9NwAzj_J_6vqtZvPeuP7q0XM-ceT-sCliNNIIuSKZzWTnB2MyfxM1AyR_cBO_PrzdNK4XYAVPRCsRQ
 HR: AURORA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/d6Qd5Oevxp5DKNXFmMoAS1XEJyf_9MuH7YmGjF6qWNVNORUCz3qrFC-oXhdxASryTOEphDECMWbuk0HJYokvb9UmYpnxwldSk52z47lnjzoSiw
-HR: SportTv 2 HD  ->  https://iptv-epg.org/images/WD5AgyEaenoky_sfVZAlEkB6nBeuJ5N0QcXzXEY-ltVakTeMF_RTVIwKMvAzfBhHkqhwYqnZcQ9yZJKGTrDkmZ3R8Q
+HR: SportTv 2 HD  ->  https://images.open-epg.com/18934438.png
 HR: MARIA VISION MEĐUGORJE ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/vIPmQiUw5ouSxVMX3wFa7wlo_xuIOM5hz7Lg_YY8Pl8GhAPKF-wuxTVbKL0np-ND7cyKukW-rIGkqn3jrc73kXifMLk7rwkdCFR0ofa0mgD1Mvp3af-GKXq-VdnOEA
-HR: SportTv 1 HD  ->  https://iptv-epg.org/images/nWUr3ik8R8ImjpskvhIqZxe_0_gd1ARUI-eaBYwbgd1thRjQ9K69xgAcgXn6EXCK6IlazBG7x-ri-77TjAI5CPs0EA
+HR: SportTv 1 HD  ->  https://images.open-epg.com/18934437.png
 HR: CGTN ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/UGzjoajKap70ZyVWfebBiwCG2533dbyo1-_HzJLAiZ3ERyijxsH2RZrrm0f5yx1TeTpGetYr3dnEKM73IEFze3af_WAMwVOFI5ffCNDZ
-HR: SportTv 3 HD  ->  https://iptv-epg.org/images/_Nyw5j4TrQpEJeloKmXQe5-nL3gIrHrBUf5KQlgDKzx7o8PHY1y2ZsSE6epFxkj3zzg3ztnd4Cld8s1j7JECJXfN8w
+HR: SportTv 3 HD  ->  https://images.open-epg.com/18934439.png
 HR: BLOOMBERG ADRIA ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/td-pKBRHKLXkPamnuN-r_7fc4ZW_dF7MzpayC3Uz7X-YQld7wmuRgJcYBXRFcJVtjUaJoeKliqtW4eV_CAyH6V3e70KBHpa-0gcfg-5eAzOkzLvqW4uqsA
 HR: KANAL RI ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/oLt34bzvNuJl37m8u5DAdXaIU0xxDmY_BUhc18BPSMvV7ezCL8LOO4byPUb2sz4R_cGH7ygdO5IfNq3vW18PcwmnQWkoKipdH3SBsdUFpSX9
 HR: VTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/-F_ELMn6TpXWmiI2wa8Lsskoj-4PuL2IeZyM5bwdNymhUJBd9MPZMnO7AGC0GueNSaYelQIy35KWTJtRHs6x0-BF3biREX0Z4bgYVSs
