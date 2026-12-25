@@ -119,6 +119,49 @@ OVERRIDES = {
     },
 }
 
+# Logos for channels that no other source has one for: channel name -> file in that repo.
+EXTRA_LOGO_URL = "https://raw.githubusercontent.com/OwnerPlugins/logos/main/logos/SNP/{}.png"
+EXTRA_LOGOS = {
+    "BH: O MUSIC ⱽᴵᴾ ᴿᴬᵂ": "omusic",
+    "BH: RTV USK ⱽᴵᴾ ᴿᴬᵂ": "rtvusk",
+    "BH: TV SA ⱽᴵᴾ ᴿᴬᵂ": "tvsa",
+    "BH: RTV BPK ⱽᴵᴾ ᴿᴬᵂ": "rtvbpk",
+    "BH: TB1 ⱽᴵᴾ ᴿᴬᵂ": "tb1",
+    "BA: Al Jezzera Balkans": "aljazeerabalkans",
+    "GOLD: DR1 SYN ᴿᴬᵂ": "dr1syn",
+    "GOLD: DR2 SYN ᴿᴬᵂ": "dr2syn",
+    "GOLD: FREEДОМ ᴿᴬᵂ": "FREEДОМ",
+    "DK: DISNEY JUNOIR SD ⱽᴵᴾ": "disneyjunior",
+    "RS: Planet Earth HD": "planetearth",
+    "RS: Discovery World": "discoveryworld",
+    "RS: Discovery Showcase HD": "discovery-showcase-hd",
+    "RS: DISCOVERY_DTX": "dtx",
+    "RS: Woman": "woman",
+    "SR: KCN 2 ⱽᴵᴾ ᴿᴬᵂ": "kcn2",
+    "RS: Mtv Dance": "mtv-dance",
+    "RS: Roma TV": "roma-tv",
+    "RS: Esp 2 HD": "esp2-serbia",
+    "RS: Comedy Central": "Comedy Central",
+    "SE: MTV 80s": "MTV 80s",
+    "SE: BANDIT ROCK": "banditrock",
+    "SE: BANDIT CLASSIC ROCK": "banditclassicrock",
+    "SE: STAR FM": "starfm",
+    "SE: NRJ": "nrj",
+    "SE: RIX FM": "rixfm",
+    "SE: POWER CLUB": "powerclub",
+    "SE: SVENSKA FAVORITER": "svenskafavoriter",
+    "SE: POWER HIT RADIO": "powerhitradio",
+    "SE: DI TV ᴴᴰ ⱽᴵᴾ": "ditv",
+    "DE: EUROSPORT360 HD 1": "eurosport360-hd-1",
+    "DE: EUROSPORT360 HD 2": "eurosport360-hd-2",
+    "DE: EUROSPORT360 HD 3": "eurosport360-hd-3",
+    "DE: EUROSPORT360 HD 4": "eurosport360-hd-4",
+    "DE: EUROSPORT360 HD 5": "eurosport360-hd-5",
+    "DE: EUROSPORT360 HD 6": "eurosport360-hd-6",
+    "DE: EUROSPORT360 HD 7": "eurosport360-hd-7",
+    "DE: EUROSPORT360 HD 8": "eurosport360-hd-8",
+    "DE: EUROSPORT360 HD 9": "eurosport360-hd-9",
+}
 SKIP_TAGS = {"credits", "icon", "image", "url", "country", "video", "audio", "subtitles", "length", "language",
              "previously-shown", "orig-language", "keyword", "review"}
 KEEP_PAST = dt.timedelta(days=1)
@@ -328,6 +371,8 @@ def main():
         return None
 
     logos = {c["name"]: u for c in channels if (u := logo_for(c))}
+    for name, file in EXTRA_LOGOS.items():
+        logos.setdefault(name, EXTRA_LOGO_URL.format(urllib.parse.quote(file)))
 
     # id -> (programme source or None, logo or None)
     outputs = {i: (s, None) for i, s in safe_ids.items()}
