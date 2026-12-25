@@ -871,14 +871,14 @@ DK: TV 2 / Syd  ->  https://iptv-epg.org/images/Mmq6Ss4b9LqI6YQKjN-6BBharSfMhKvs
 DK: TV 2 / Øst  ->  https://iptv-epg.org/images/jPXergNRg4STQ7YI-U6Pi0HfCDZ-r2vpdv7vy8mw6VcqrBIFIIcgNgoSH4wjCbTK6Y1xHcTxAy-CPzMY5LN8dSong3Py8U9AWqHFQ-97tqjecfvSxA
 DK: TV 2 / Østjylland  ->  https://iptv-epg.org/images/PX3zLmPWuu8DXGPrP9C29qrMElsrjeJpwKpOD9BPWC06u3uikuC0qEWAlPa83kXrP1Q8IqhEa7Nv36DEC-RpEekdaFi_nC32VtWXN3G5qqhCdHYqZ9Bd78nISAA
 DK: TV 2 ᴿᴬᵂ  ->  https://iptv-epg.org/images/zzxh_hfxsFST5Opw9_GjJ0-IlFPgQ2q1YcvBoAhDSH8b7p5SunZScNLk-7IfksokaZIP3yUIH5zUZPg8_Rhm0na-aFIqteR9L9a1Cu65
-DK: TV 2 Charlie ᴿᴬᵂ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV 2 Fri ᴿᴬᵂ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV 2 ECHO ᴴᴰ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV 2 News ᴿᴬᵂ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV 2 SPORT ᴴᴰ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV 2 SPORT X ᴴᴰ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: SPORT LIVE ᴴᴰ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
-DK: TV3 ᴿᴬᵂ  ->  https://raw.githubusercontent.com/markusenmartin/hr-epg/main/blank.png
+DK: TV 2 Charlie ᴿᴬᵂ  ->  https://iptv-epg.org/images/AFuYIP0dENSEggKV2FfJfr4oyTOXfOyVCmgzSnNppP39bBKI18_8A9Lf3MLYfeEq1cr6yV7bZJTE1nnLEeqLGJvcLlAQd3KT6ld4gTQMpQsKOOfM
+DK: TV 2 Fri ᴿᴬᵂ  ->  https://iptv-epg.org/images/hpMeeTtDK0Swm7xBPBw8pZniCvMJsrGI3QyBwKc8lqXKDjj-Ak3NJ1jl0FWiaa_BdQ7XACmE6VDFWiMQz5XMBUl9cgeXQ2kedMVHQYDOolw
+DK: TV 2 ECHO ᴴᴰ  ->  https://iptv-epg.org/images/e7KuqJl9smjSkKRlbXIq6K_HeRp-H7Kddv5Mt4vNAlcBLba-QdXfNN37qJfjFuO_VoWyI9Hn22X4KUx-TK2cGxIsXTrk54n_H-4QmzKdL58q
+DK: TV 2 News ᴿᴬᵂ  ->  https://iptv-epg.org/images/ulNTq7uqOe3PpebKxBl_ywYCvah-71N5eALL47JJiTjqBWcFd8MEUwcr75RuBpZVwQNkBYvN_Ceo06pVv6VF8d-n9voaiG8GpaH_aA3OfbZP
+DK: TV 2 SPORT ᴴᴰ  ->  https://iptv-epg.org/images/4lpGAO3LZNyCWbnEjrfpC8epvc3dgqPG-5aQCIcOdvM4fZL8JU3og94tzo1bGcTv3QyP0Q23JNTQxOGV1nZVVe3PYs-O3NtB4qIYBQoWD4AkBQ
+DK: TV 2 SPORT X ᴴᴰ  ->  https://iptv-epg.org/images/14ofpI4GFHNgaeQq1LJS9lJzIpNIls1_oxoKGhz1ZW1VaK3nlNLLAuQpVYaodlxNYcX-GjnPBJutch4xPtVl9q2ynCLj19_rSPm05RpNaAJTIqw
+DK: SPORT LIVE ᴴᴰ  ->  https://iptv-epg.org/images/hr1gmAz4nTOMrpp3hkPXPcDA8Mbdt60y5532gIVAdJf_Q5fCklBW71SFcUbFO2DQiFos-_8CTr8hRsVXFGGb86srFPPJ_CXtZEZqP0deG_DoJLI
+DK: TV3 ᴿᴬᵂ  ->  https://iptv-epg.org/images/mrI__G13WnXu1b-X7bDUFllwekK1nzuk9YsvX-sk6yTeW3vmSLBPK44bOR42YuJuwDkv7SQ0vMv3iv_Q-7k-NwfCL-hulV_KzXHvSQM
 DK: TV3 MAX ᴴᴰ  ->  https://iptv-epg.org/images/TGhQWCZ2k_Fdh13Ae529ET1Si8w7hgwxBlO3SvvWbvoTOk5TuwLNtKwgL4Z9592ejXMXANs_1khkQeB8sYUclSfc2yK7C_4_x73Zw6j3oAo
 DK: TV3 Puls ᴿᴬᵂ  ->  https://iptv-epg.org/images/R8RATVhZPb-wClwUJ8vWOCwUjHJEgUU2jvhcIqYiPnnP4hVQ0qCs_uL19Bqc_azmjFo0VwHzZa-a6sbwbHzrDuzNs-V6Gkxod1skKESaE4gl
 DK: TV3+ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rZrphGRI27AX-NG1idtmHLVzfftBvBmLE3uHTGsJz0pf92X7vLWs9dI3H4NmCsZgTBaZsFAwhWYYquqrOAB10zuvO7Xszx80AyEA9AnkwM8
