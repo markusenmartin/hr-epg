@@ -203,7 +203,7 @@ DK: VIASAT EXPLORE HD  ->  https://iptv-epg.org/images/-YmXoXbAj_bdKqFXZde88AaC3
 DK: VIASAT FILM ACTION HD  ->  https://iptv-epg.org/images/bIskd8uTtVZrufhGPxTnQ33cXamWlly_ga_rBPBNHHV76o57j6yg-dS3UI4kBJhYxOVTCdjJaH9pq2tn5vT8Qxpo_Jgufe-Yav0XRPz_TOZc9Nf09V85-IU
 DK: VIASAT FILM FAMILY HD  ->  -
 DK: VIASAT FILM HITS HD  ->  https://iptv-epg.org/images/RvhwIkHzpaO-BxrwloDfJvhdPH3VaI3UTKbq4rNY6hNlPA42TXcSkXYDdXHL9o6AxEXjPsS1n6RoaaClHeuqJPH8aF6hhuLHsEdwKJhyntJfbmyLrT8V
-DK: VIASAT FILM PREMIERE HD  ->  -
+DK: VIASAT FILM PREMIERE HD  ->  https://iptv-epg.org/images/vhIlYx4Fko3TnZtBCi4GLeXGZpKuglx4-YiO-GNRtXHTozL2wLW9icWiF2j384A5JXLaPBGWl5pjc-aUIwPnumZJqSuSjYM9jeul7UhBIrJxTifqyCYDi_a1Iw
 DK: VIASAT GOLF HD  ->  https://iptv-epg.org/images/Xa55xqlHP773qTtCApiHrzPwF32VP6RKFzkao0k4vDxSwkw5vtyB5TAQejGgQnigfkQciZuEsmyAS0T8z71ZEcsVlRUrLfEMPQGYLRu_AifqiOY
 DK: VIASAT HISTORY  ->  https://iptv-epg.org/images/qgJ5qgorN6Fc_X9AaD4mL3SHVOyl-1caLYtSi9q0-5ALPAL1ZmtEWoOCHrRs89ks3oBXq0XFSOyABJWHBoiI7dzfzaz6P1hjJse8BHbLJJ8Qb8p3e7vv
 DK: VIASAT HOCKEY  ->  -
@@ -231,7 +231,7 @@ HR: ARENA SPORT 9 HD  ->  https://iptv-epg.org/images/4pMUFDi7r3pZ-UO12j6SYT0PQj
 HR: AURORA TV HD  ->  https://iptv-epg.org/images/d6Qd5Oevxp5DKNXFmMoAS1XEJyf_9MuH7YmGjF6qWNVNORUCz3qrFC-oXhdxASryTOEphDECMWbuk0HJYokvb9UmYpnxwldSk52z47lnjzoSiw
 HR: AXN ADRIA  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN.png
 HR: AXN SPIN  ->  https://ssc.a1.hr/ITV/pictures/logos/AXN%20Spin.png
-HR: BABY TV  ->  https://ssc.a1.hr/ITV/pictures/logos/Baby%20TV.png
+HR: BABY TV  ->  https://iptv-epg.org/images/P38gXKR47-ke2T4Eky0bI9GQGATF5cDPGEXd2X2kjIfpN8-hPwNKqkwJL_U2ZLOPQZOp43kmFeqW485VI8pLXkIav0Nt5GCONVPPNWElLb0
 HR: BBC EARTH HD  ->  https://iptv-epg.org/images/DZuNWqP6ahD6m9gKzPhBHGgDF15-KHiIXl3bJU_PGzCkllPCng3OfhSl3H2b67pw5ERjatTLhfomL-Hz7h_ZhRtAaP5NXz7Rhym74SrV8nmCuA
 HR: CINEMA FHD  ->  https://images.open-epg.com/17870.png
 HR: CINEMAX  ->  https://iptv-epg.org/images/G8JOqYUQ9it_P850QALD_ylURFzf5G6vUBmdsBjtJ_VcQcdMHsWfpUnUkoGmscF7plDnYClOTCfjM6c7nCaAAr3Sbs4OS526WfP_LT0PojNY
@@ -250,7 +250,7 @@ HR: CRIME+ INVESTIGATION  ->  https://iptv-epg.org/images/yg3CTIE0k2NGDU90cS5FXH
 HR: CRIME+ INVESTIGATION HD  ->  https://iptv-epg.org/images/yg3CTIE0k2NGDU90cS5FXH_TIaXHMNfaJmzFKTMOc_C1DrycyC1ObsaYF1LQU2-gq1OKhkoVw4j_PfyHR8yxUOz5JI3n8AGCBnZjKEjkC_T-mQb2ncpnhlCuo0wKDJA
 HR: CROMAX SELECT 2 HD  ->  -
 HR: DA VINCI FHD  ->  https://iptv-epg.org/images/Ik6QOnGz0ED1HAbiGEOnSL5zBj2IgjbqRWDKb6eMe4aPYCSRu3hBW5Qy63ZnEAC7WHiyhQs92940tbIqBuLB4VoGTVCOTPCCsU8BigDvPV_y
-HR: DALMACIJA  ->  https://images.open-epg.com/7220.png
+HR: DALMACIJA  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
 HR: DIVA  ->  https://ssc.a1.hr/ITV/pictures/logos/DIVA.png
 HR: DOCUBOX  ->  https://iptv-epg.org/images/8moHI_O5qo3hwyC_L-RlgCYAyMKKtAvwL4a4Cb88tq6DUDLaFwknak-RRQMOWnfNenZZqxoZnY8kIc4SMX_06y35
 HR: DOKU TV ADRIA  ->  https://iptv-epg.org/images/OxNFbjUYM4AyFrwLJ17vShgl8eUoaK-QExZ8yWEK7IOnhDk3lX7ymsquRjS8yDDNONKYk61Vw2NW8g7TJtNHc-U4oPhCMQYXDzAO8Mqo4OE
@@ -336,14 +336,14 @@ HR: SPORT KLUB 4 HD  ->  https://iptv-epg.org/images/xc0A5PnwlzCrFuU_7kaZGHd8tvm
 HR: SPORT KLUB 5 HD  ->  https://iptv-epg.org/images/xCiQ7KJw_JEf59NKKmQn3BwHyLKJM8KzdmGE6XS1Rq4cp8bwvq7CCI_n1dI6SFfiu9HfmfjB6bacd3wiuLzat3hA4F7hNDF7PLgDGr7nZoW1AHR4
 HR: SPORT KLUB 6 HD  ->  https://iptv-epg.org/images/FDNVp_QlWQZR2kUm1UjlcAqEcxUf0trd_LTjSPx3KaoYFVOyxcPKj4ZlVY0dQcwdRCsOGSFlFC4zTjqO-zlNm1vYyzFnKHhiTgrhEPMs58MJP0GZ
 HR: SPORTSKA TV  ->  https://iptv-epg.org/images/bYZC92Jc-l8-CC7ntFXcG98tr0TpIfQy3LJEDO2fKd0OEsMk643eY4gGsr_8dYQrLs-KCoc_CjICUypKYMhQ_5TNehxVka9it1sV-c1D3jJIjg
-HR: TELEVIZIJA DALMACIJA  ->  https://images.open-epg.com/7220.png
+HR: TELEVIZIJA DALMACIJA  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
 HR: TLC HD  ->  https://iptv-epg.org/images/cX436CIv1BSYRFlu3iWfzUXcah8dm_5nFl-0rlyn0WNYU_A4Po5rksc4KAuF48eWX7yZp7xu_AScp5pr486K8r9pgti6FELo-o1iqw
 HR: TNT KIDS TV HD  ->  -
 HR: TRAVEL CHANNEL  ->  https://images.open-epg.com/18075.png
 HR: TREND  ->  https://ssc.a1.hr/ITV/pictures/logos/trend_tv.png
 HR: TREND TV KARLOVAC  ->  -
 HR: TV BANOVINA HD  ->  https://images.open-epg.com/10132750.png
-HR: TV DALMACIJA HD  ->  https://images.open-epg.com/7220.png
+HR: TV DALMACIJA HD  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
 HR: TV DUBROVNIK  ->  -
 HR: TV TREND KARLOVAC  ->  -
 HR: TV ZAPAD HD  ->  https://iptv-epg.org/images/FwAsMkUZ4hP-tQX9AfKS6X5dyo6sPac1aH5KDpH1pAVOawgFFlJH4Ah-E9Zx0hri4H2nIPyoraaulpaf2mkZvDpiawvUNH45cSyR0c8QUbfJ
@@ -1054,7 +1054,7 @@ HR: N1 BH HD  ->  https://iptv-epg.org/images/jLBPVTvAGRppojI02Ehre9NKF-fFyI2Jv4
 HR: 24KITCHEN ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/eh8N9Naj9oVqQVKYxxcApLDAcruhs1GkEVDvxGgOgaHrrUKT5rlfyoKjhqvI7JDhQQwF2yvdHTCW-G2Yg8CizzBe4-10SnMkwcJEjNCGUgWkNeY
 HR: AMC BALKAN ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/o5OOZGt2dTXBGUPvbcLyzC5jtoCpSTTqUaeo8A_AW0_WlVMrgcHN-N2co9A755E9_t3f0FzbInMJ6XY30s8ZUoo3gProcip-kk_mfRk
 HR: AL JAZEERA BALKANS ⱽᴵᴾ ᴿᴬᵂ  ->  https://ssc.a1.hr/ITV/pictures/logos/Al%20Jazeera%20Balkans.png
-HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://ssc.a1.hr/ITV/pictures/logos/Baby%20TV.png
+HR: BABYTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/P38gXKR47-ke2T4Eky0bI9GQGATF5cDPGEXd2X2kjIfpN8-hPwNKqkwJL_U2ZLOPQZOp43kmFeqW485VI8pLXkIav0Nt5GCONVPPNWElLb0
 HR: DISNEY CHANNEL ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/D4awGXgrAOmXZWUxvopHfGHA6cAYo6qLoNJHciBcgn-MiqaZQqpD_yB4J2FpQVAZZ-C_oRaUOk5ylBHmG8Zs0dNkmsFhYIynbFbYcVUj3PJXLiowv0sg
 HR: DIVA ⱽᴵᴾ ᴿᴬᵂ  ->  https://ssc.a1.hr/ITV/pictures/logos/DIVA.png
 HR: E! ENTERTAINMENT ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/DMH22Z1O3VTjbK8wdjX39W-_O3X422XbT7rLQFIUr1sXtxnzkQQw4Leqrjz5FBdOIeZBAZyYaqVsV_PFKrcbbB9LTqlwEqG0u4zrk1TLC0vwMuwuA6IIvg
@@ -1092,7 +1092,7 @@ HR: SBTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/PA45glCV_lj56p_vth
 HR: SABORSKA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/10132681.png
 HR: SCI-FI ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1NUAt2f2XxOBDDNfb3YSXCGozNNxoiNffu2Cyhu_YixFIi02Af-onCBQ5NHCU7R20kWV9G5zFWzfW3vrqdQA_EY0s1lNdawRFbwSGEjn
 HR: SPORTSKA TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/bYZC92Jc-l8-CC7ntFXcG98tr0TpIfQy3LJEDO2fKd0OEsMk643eY4gGsr_8dYQrLs-KCoc_CjICUypKYMhQ_5TNehxVka9it1sV-c1D3jJIjg
-HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/7220.png
+HR: TV DALMACIJA ⱽᴵᴾ ᴿᴬᵂ  ->  https://ssc.a1.hr/ITV/pictures/logos/TVD-LOGO-140.png
 HR: TV NOVA PULA ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/10115521.png
 HR: TELEVIZIJA ZAPAD ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/10115497.png
 HR: Z1 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/HbklF4peuPt3ZnIkXCHIJ-WvH14xJ-Fr_Cwd0fs3XjhS50aCWppidqXU499btmBsiqYBoUu-2k1epXJTthQIuv9i2xjaAkXcbwrvIA
