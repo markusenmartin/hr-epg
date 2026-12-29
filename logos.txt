@@ -1150,7 +1150,7 @@ DE: SPORT1+ HD  ->  https://iptv-epg.org/images/uIiN5sdyLsuT8KaZX2i1xLNeAZ0MQq8Q
 DE: SPORTDIGITAL HD  ->  https://iptv-epg.org/images/9gnkJxInoqhLyHK0wqSf2wGX_jnOTA3O_4i3nMrtPsF-_SQ1dY2srf3TArRLWm-gSLP2gvKhvnsCqbUe3N9WdGYdxFrtX0LNHhCxUXQmZCWMqz46YnFYhg1ww5_kVw
 DE: TENNIS CHANNEL  ->  https://images.open-epg.com/7567.png
 DE: DFB.TV HD  ->  -
-DE: FC BAYERN TV HD  ->  -
+DE: FC BAYERN TV HD  ->  https://images.open-epg.com/18940954.png
 DE: DAZN 1 ᴿᴬᵂ  ->  https://iptv-epg.org/images/E8gJZ4iWs8XTvzMohjxV8mJSf6YolwSbUnpuAz9aaBcwieh5cSxI-8QI9pbti5oWUE6mdHt7IFgjgueeLVHOLREozb3Hzggvp7f963Aj4g
 DE: DAZN 2 ᴿᴬᵂ  ->  https://iptv-epg.org/images/N_Buxpo07GZyYGsCZElmiP4gLK8ovuXq7TdbtkUxAKJ8OmOOBp9Gu_0_DPgdit2y3B40xyJLg0k2l3FD4tzYuRmxPhr65Hzpy3sFv5tRgw
 DE: SKY SPORT NEWS HD (SAT)  ->  https://iptv-epg.org/images/49bYeaxESmCBbttkf3Isl_WE84g1FqqR-yEUGBrww8-Pqc5wdas8caRM4wfKhnGN5GoRxP-Q_t6MSZe1tD5lvhzWZmgUbDLLfSGXgL4edcjmC_lbBos
@@ -1219,7 +1219,7 @@ SR: PRVA PLUS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/fCmUVmPM8L_sz
 RS: Podrinje TV  ->  https://mediasb2c.mts.rs/medias/b06dfe9f4fc78d11e276a9d253077439.png?context=bWFzdGVyfGNoYW5uZWxzfDEzMjE1fGltYWdlL3BuZ3xhR1F5TDJobVlTODROemsyTVRjMU1EY3pNekV3TDJJd05tUm1aVGxtTkdaak56aGtNVEZsTWpjMllUbGtNalV6TURjM05ETTVMbkJ1Wnd8Yzg5NGE1YjZlMDRlYjM4ZGYxODUwY2E5NTU2NTk2MWZjYmRhYWVhMmY0M2E2NWRmN2UxNGRjZGY2NjY4OGU4NA
 SR: PRVA FILES ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Files-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDY2Nzd8aW1hZ2UvcG5nfGFHUXpMMmcxWVM4eE5qazBPVGd6T1RjMU56TTBNaTlRY25aaExVWnBiR1Z6TFhSeVlXNXpjR0Z5Wlc1MFh6SXdNSGd5TURBdWNHNW58N2I5MjJhODA1MTQ3NGRhNGIxNDdlZTIxZmEwMzE4MjI5ZGUyMDMxMGY0MDE0YzRjNjU1MDZiNTI2M2FlMzQ1NA
 SR: PRVA LIFE ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Life-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDU5MDh8aW1hZ2UvcG5nfGFETmlMMmcxWlM4eE5qazBPVGd6T1RnMU5UWTBOaTlRY25aaExVeHBabVV0ZEhKaGJuTndZWEpsYm5SZk1qQXdlREl3TUM1d2JtY3xmYTU2NWRkYzA4NGFiZjgzOWViZDhmMzAwZGZiOTE1N2Q0NWIyYzk2MTAwODkxY2I2NWIwZmIwZTMzN2RiZTkx
-RS: Rtcg Sat  ->  https://images.open-epg.com/18031.png
+RS: Rtcg Sat  ->  https://images.open-epg.com/13789344.png
 SR: PRVA KICK ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sh1gKASbkbqHn9Z37DDZwXFmYuK7d600SXElvSk8Zj-XqaHMeQHCCtOlYAhfgnnp74ZbeUuah46SpEZIIFaB26OjkqHw69nIBcfFMYcDSCEz
 SR: PRVA WORLD ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1JSVoIVLQDm3JivQo_Y8GcNgvmH_BDgdiw4MamIwubYpFwDsPYQLGyM5a-2jl88vvfx0FB6xR_jOPkMib44W7tLVneoMQizwy2OwIDu6a-3-xQ
 SR: INSAJDER ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/yxXK4XRPXVNF6IMtaCCqHFlP3ghjtd8AlSGbwEgM4MFT-GNOliW9yXl1b3EaegbveNbKeRegiXp-_9Wm9nTuKQ-1VuNNcxQ0_l7hRuiUc1GH
@@ -1282,7 +1282,7 @@ RS: Nova Rs  ->  https://images-web.ug-be.cdn.united.cloud/2023/01/04/09/58/40/l
 SR: ARENA SPORT 10 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sN2uX-G1keOFDPP9mJHEQWk7QcxWHUD3VL5T6UhYjA_D7lWoAf9cvhmoS2aRvgg6swpvSAyMTACDPlj_3sA1yaHAuwIPTnm4Vs7LF1hYclKPmeBusQ
 RS: Nova M  ->  https://images-web.ug-be.cdn.united.cloud/2023/01/04/09/36/15/light_288x162.png
 SR: PREMIER LEAGUE TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/XRvUMast1u394HKZQARLEcyVK16pPEtjpr0kssmg5PGgioJXVby6X8OFC52iNUAXcAP-5_X1r-GX6Jk0MsLR2Qkp6tyvyIsy1IEWzltSf7YVvbq86yOccQ
-SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/10604947.png
+SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/nVLcGLPkEUycr6vMPL2RwI_MNhP12prpN0E2xVGcUk7ZWPK7Cq_kCiRdw3iy_69wFgTEYQPYl9JAmUJTMd5ywW_h20hInSIY-KqTF7tiF-ZvysUyjSc
 SR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/QgJWCvu1uTitDOPls2JY7qxif8nj1l_rIkz0sV0uloZT505fLn0ba0LSJnat3AJDt1KA_lslhvn2Lxi18H7ni9DpZPOENCe6Uu2AAstPoLgG1pc
 SR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rD4zTVnF63JcepJk8cxPQxbzx4JB-kDcVYqyYi4_9hlkf8nRFgYdPfNeIfJamNeJEJnAQqO7fOGWyt3djoOHWGK4FR4agqm9QRbNdhM_z_q3gAXj
 SR: LFCTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/679c04345b8b49526682771ca7e8bdf8.png?context=bWFzdGVyfGNoYW5uZWxzfDYzNTB8aW1hZ2UvcG5nfGFHTTBMMmc0TXk4NE56azJNVGc1TXpreU9USTJMelkzT1dNd05ETTBOV0k0WWpRNU5USTJOamd5TnpjeFkyRTNaVGhpWkdZNExuQnVad3xhMDAzNjI4ZmFlYWU5NGZhYmE1YzZhMzNhZGMwMGE0OTE1Y2VlNDBkMGFlMGVjNWYyNTUzMzQxNDAwZWJhYTA0
