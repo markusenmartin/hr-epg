@@ -253,7 +253,6 @@ HR: TV TREND KARLOVAC
 HR: UFC FIGHT PASS
 HR: YU FOX LIFE
 MN: RTCG 3
-MN: RTCG SAT HD
 MN: RTV NIKSIC
 MN: TV 777 PODGORICA
 MN: TV TEUTA
@@ -400,7 +399,6 @@ DE: DFB.TV HD
 RS: Woman
 RS: Sport Klub Special
 RS: Simic Tv
-RS: Rtcg Sat
 SR: KCN 2 ⱽᴵᴾ ᴿᴬᵂ
 RS: Ntv Jata
 RS: Nova Rs
