@@ -523,7 +523,7 @@ RS: NOVA S HD  ->  https://iptv-epg.org/images/f-LUmeSmobYQpCa5zl_vA5Fm9e5_tyJGR
 RS: NOVA SERIES HD  ->  https://iptv-epg.org/images/rYZ_-4l70E6p4_VCUPz0N1XkeB-s9W_pA8yHrvQ1twOS2bKrpoKnfiRtM_urBLsM58IvCQogKUcOzTMiG54RlU5qqltAapjcRSQKAVa3HmndToc
 RS: NOVA SPORT HD  ->  https://images-web.ug-be.cdn.united.cloud/2025/03/25/14/26/34/xl_sport_light.png
 RS: NOVOSADSKA  ->  https://iptv-epg.org/images/3R4M0tezsIWuzYpwjIsQmqSdzUpVBTmvwjtdT6MlOVglQik2arMCZWxU-uD8qBvU8VuVbAd4t229TDCZMm73SxRV4i-b3fgkCyYrnIKK1I4XyL9Log
-RS: ONA TV  ->  https://mediasb2c.mts.rs/medias/ONA-TV-LOGO-200x200px.png?context=bWFzdGVyfHJvb3R8MzY2OXxpbWFnZS9wbmd8YURrekwyaGhNQzgwT0RRM05UUTFNVGcxTURjNE1pOVBUa0V0VkZZdFRFOUhUeTB5TURCNE1qQXdjSGd1Y0c1bnwwNzJjNjA4YzNhMTU4ZmM3ZTAxZTRkNmFmNzUxMThlY2I2NzhiYTdlYzgwODViNmQyN2U5ZWIxOTQ4OGY5NWJl
+RS: ONA TV  ->  https://images.open-epg.com/nologo.png
 RS: PALMA PLUS  ->  https://iptv-epg.org/images/RknOav-4KTIUm0CWGv3aSsPKTcp67Q4hu6-AtgW7jCuI5wVPmSwdENE7dY4NNsNtBvko4twzn040VEvQZi3XkyvmLs2VJuhz96uxpGnBznSxwD8a
 RS: PAROVI 24  ->  -
 RS: PARTIZAN TV  ->  https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/serbia/tv-partizan-rs.png
@@ -1219,7 +1219,7 @@ SR: PRVA PLUS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/fCmUVmPM8L_sz
 RS: Podrinje TV  ->  https://mediasb2c.mts.rs/medias/b06dfe9f4fc78d11e276a9d253077439.png?context=bWFzdGVyfGNoYW5uZWxzfDEzMjE1fGltYWdlL3BuZ3xhR1F5TDJobVlTODROemsyTVRjMU1EY3pNekV3TDJJd05tUm1aVGxtTkdaak56aGtNVEZsTWpjMllUbGtNalV6TURjM05ETTVMbkJ1Wnd8Yzg5NGE1YjZlMDRlYjM4ZGYxODUwY2E5NTU2NTk2MWZjYmRhYWVhMmY0M2E2NWRmN2UxNGRjZGY2NjY4OGU4NA
 SR: PRVA FILES ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Files-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDY2Nzd8aW1hZ2UvcG5nfGFHUXpMMmcxWVM4eE5qazBPVGd6T1RjMU56TTBNaTlRY25aaExVWnBiR1Z6TFhSeVlXNXpjR0Z5Wlc1MFh6SXdNSGd5TURBdWNHNW58N2I5MjJhODA1MTQ3NGRhNGIxNDdlZTIxZmEwMzE4MjI5ZGUyMDMxMGY0MDE0YzRjNjU1MDZiNTI2M2FlMzQ1NA
 SR: PRVA LIFE ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Life-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDU5MDh8aW1hZ2UvcG5nfGFETmlMMmcxWlM4eE5qazBPVGd6T1RnMU5UWTBOaTlRY25aaExVeHBabVV0ZEhKaGJuTndZWEpsYm5SZk1qQXdlREl3TUM1d2JtY3xmYTU2NWRkYzA4NGFiZjgzOWViZDhmMzAwZGZiOTE1N2Q0NWIyYzk2MTAwODkxY2I2NWIwZmIwZTMzN2RiZTkx
-RS: Rtcg Sat  ->  https://images.open-epg.com/18031.png
+RS: Rtcg Sat  ->  https://images.open-epg.com/13789344.png
 SR: PRVA KICK ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sh1gKASbkbqHn9Z37DDZwXFmYuK7d600SXElvSk8Zj-XqaHMeQHCCtOlYAhfgnnp74ZbeUuah46SpEZIIFaB26OjkqHw69nIBcfFMYcDSCEz
 SR: PRVA WORLD ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1JSVoIVLQDm3JivQo_Y8GcNgvmH_BDgdiw4MamIwubYpFwDsPYQLGyM5a-2jl88vvfx0FB6xR_jOPkMib44W7tLVneoMQizwy2OwIDu6a-3-xQ
 SR: INSAJDER ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/yxXK4XRPXVNF6IMtaCCqHFlP3ghjtd8AlSGbwEgM4MFT-GNOliW9yXl1b3EaegbveNbKeRegiXp-_9Wm9nTuKQ-1VuNNcxQ0_l7hRuiUc1GH
@@ -1282,7 +1282,7 @@ RS: Nova Rs  ->  https://images-web.ug-be.cdn.united.cloud/2023/01/04/09/58/40/l
 SR: ARENA SPORT 10 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sN2uX-G1keOFDPP9mJHEQWk7QcxWHUD3VL5T6UhYjA_D7lWoAf9cvhmoS2aRvgg6swpvSAyMTACDPlj_3sA1yaHAuwIPTnm4Vs7LF1hYclKPmeBusQ
 RS: Nova M  ->  https://images-web.ug-be.cdn.united.cloud/2023/01/04/09/36/15/light_288x162.png
 SR: PREMIER LEAGUE TV ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/XRvUMast1u394HKZQARLEcyVK16pPEtjpr0kssmg5PGgioJXVby6X8OFC52iNUAXcAP-5_X1r-GX6Jk0MsLR2Qkp6tyvyIsy1IEWzltSf7YVvbq86yOccQ
-SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/nVLcGLPkEUycr6vMPL2RwI_MNhP12prpN0E2xVGcUk7ZWPK7Cq_kCiRdw3iy_69wFgTEYQPYl9JAmUJTMd5ywW_h20hInSIY-KqTF7tiF-ZvysUyjSc
+SR: ARENA 1X2 ⱽᴵᴾ ᴿᴬᵂ  ->  https://images.open-epg.com/10604947.png
 SR: ARENA FIGHT ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/QgJWCvu1uTitDOPls2JY7qxif8nj1l_rIkz0sV0uloZT505fLn0ba0LSJnat3AJDt1KA_lslhvn2Lxi18H7ni9DpZPOENCe6Uu2AAstPoLgG1pc
 SR: ARENA ESPORT ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/rD4zTVnF63JcepJk8cxPQxbzx4JB-kDcVYqyYi4_9hlkf8nRFgYdPfNeIfJamNeJEJnAQqO7fOGWyt3djoOHWGK4FR4agqm9QRbNdhM_z_q3gAXj
 SR: LFCTV ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/679c04345b8b49526682771ca7e8bdf8.png?context=bWFzdGVyfGNoYW5uZWxzfDYzNTB8aW1hZ2UvcG5nfGFHTTBMMmc0TXk4NE56azJNVGc1TXpreU9USTJMelkzT1dNd05ETTBOV0k0WWpRNU5USTJOamd5TnpjeFkyRTNaVGhpWkdZNExuQnVad3xhMDAzNjI4ZmFlYWU5NGZhYmE1YzZhMzNhZGMwMGE0OTE1Y2VlNDBkMGFlMGVjNWYyNTUzMzQxNDAwZWJhYTA0
