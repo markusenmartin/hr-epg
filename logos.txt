@@ -520,7 +520,7 @@ RS: NOVA CINEMA HD  ->  https://ssc.a1.hr/ITV/pictures/logos/Nova%20Cinema.png
 RS: NOVA FHD  ->  https://iptv-epg.org/images/q_vDUa_OqwVvbU7OkhGzhJebG1rkSyr9vsQM3uQ9HbW0nflrkl9vAtGo1K6j9kANdZ-bkiWdoDz89NLHX2jSkMBKx70IR8AKNZ1jS8DYEto
 RS: NOVA HD  ->  https://iptv-epg.org/images/q_vDUa_OqwVvbU7OkhGzhJebG1rkSyr9vsQM3uQ9HbW0nflrkl9vAtGo1K6j9kANdZ-bkiWdoDz89NLHX2jSkMBKx70IR8AKNZ1jS8DYEto
 RS: NOVA S HD  ->  https://iptv-epg.org/images/f-LUmeSmobYQpCa5zl_vA5Fm9e5_tyJGRAprLojg5vTJK6dCCUHElmN6dTajM5LCVW_BEg8rYxwBFlaGs8p7MQVWgJ0qytGgZZU9TDuw
-RS: NOVA SERIES HD  ->  https://iptv-epg.org/images/rYZ_-4l70E6p4_VCUPz0N1XkeB-s9W_pA8yHrvQ1twOS2bKrpoKnfiRtM_urBLsM58IvCQogKUcOzTMiG54RlU5qqltAapjcRSQKAVa3HmndToc
+RS: NOVA SERIES HD  ->  https://images-web.ug-be.cdn.united.cloud/2022/10/20/14/30/10/light_480x270.png
 RS: NOVA SPORT HD  ->  https://images-web.ug-be.cdn.united.cloud/2025/03/25/14/26/34/xl_sport_light.png
 RS: NOVOSADSKA  ->  https://iptv-epg.org/images/3R4M0tezsIWuzYpwjIsQmqSdzUpVBTmvwjtdT6MlOVglQik2arMCZWxU-uD8qBvU8VuVbAd4t229TDCZMm73SxRV4i-b3fgkCyYrnIKK1I4XyL9Log
 RS: ONA TV  ->  https://images.open-epg.com/nologo.png
@@ -1219,7 +1219,7 @@ SR: PRVA PLUS ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/fCmUVmPM8L_sz
 RS: Podrinje TV  ->  https://mediasb2c.mts.rs/medias/b06dfe9f4fc78d11e276a9d253077439.png?context=bWFzdGVyfGNoYW5uZWxzfDEzMjE1fGltYWdlL3BuZ3xhR1F5TDJobVlTODROemsyTVRjMU1EY3pNekV3TDJJd05tUm1aVGxtTkdaak56aGtNVEZsTWpjMllUbGtNalV6TURjM05ETTVMbkJ1Wnd8Yzg5NGE1YjZlMDRlYjM4ZGYxODUwY2E5NTU2NTk2MWZjYmRhYWVhMmY0M2E2NWRmN2UxNGRjZGY2NjY4OGU4NA
 SR: PRVA FILES ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Files-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDY2Nzd8aW1hZ2UvcG5nfGFHUXpMMmcxWVM4eE5qazBPVGd6T1RjMU56TTBNaTlRY25aaExVWnBiR1Z6TFhSeVlXNXpjR0Z5Wlc1MFh6SXdNSGd5TURBdWNHNW58N2I5MjJhODA1MTQ3NGRhNGIxNDdlZTIxZmEwMzE4MjI5ZGUyMDMxMGY0MDE0YzRjNjU1MDZiNTI2M2FlMzQ1NA
 SR: PRVA LIFE ⱽᴵᴾ ᴿᴬᵂ  ->  https://mediasb2c.mts.rs/medias/Prva-Life-transparent-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDU5MDh8aW1hZ2UvcG5nfGFETmlMMmcxWlM4eE5qazBPVGd6T1RnMU5UWTBOaTlRY25aaExVeHBabVV0ZEhKaGJuTndZWEpsYm5SZk1qQXdlREl3TUM1d2JtY3xmYTU2NWRkYzA4NGFiZjgzOWViZDhmMzAwZGZiOTE1N2Q0NWIyYzk2MTAwODkxY2I2NWIwZmIwZTMzN2RiZTkx
-RS: Rtcg Sat  ->  https://images.open-epg.com/13789344.png
+RS: Rtcg Sat  ->  https://images.open-epg.com/18031.png
 SR: PRVA KICK ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/sh1gKASbkbqHn9Z37DDZwXFmYuK7d600SXElvSk8Zj-XqaHMeQHCCtOlYAhfgnnp74ZbeUuah46SpEZIIFaB26OjkqHw69nIBcfFMYcDSCEz
 SR: PRVA WORLD ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/1JSVoIVLQDm3JivQo_Y8GcNgvmH_BDgdiw4MamIwubYpFwDsPYQLGyM5a-2jl88vvfx0FB6xR_jOPkMib44W7tLVneoMQizwy2OwIDu6a-3-xQ
 SR: INSAJDER ⱽᴵᴾ ᴿᴬᵂ  ->  https://iptv-epg.org/images/yxXK4XRPXVNF6IMtaCCqHFlP3ghjtd8AlSGbwEgM4MFT-GNOliW9yXl1b3EaegbveNbKeRegiXp-_9Wm9nTuKQ-1VuNNcxQ0_l7hRuiUc1GH
